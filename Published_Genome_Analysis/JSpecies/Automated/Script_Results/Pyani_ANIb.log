@@ -1,0 +1,38 @@
+[INFO] [pyani.scripts.average_nucleotide_identity]: Using scheduler method: multiprocessing
+[INFO] [pyani.scripts.average_nucleotide_identity]: Using ANI method: ANIb
+[INFO] [pyani.scripts.average_nucleotide_identity]: Identifying FASTA files in data
+[INFO] [pyani.scripts.average_nucleotide_identity]: Input files:
+	data/kara-mokiny_8.fasta
+	data/pasa16.fasta
+[INFO] [pyani.scripts.average_nucleotide_identity]: Processing input sequence lengths
+[INFO] [pyani.scripts.average_nucleotide_identity]: Sequence lengths:
+	kara-mokiny_8: 66420
+	pasa16: 66127
+[INFO] [pyani.scripts.average_nucleotide_identity]: Carrying out ANIb analysis
+[INFO] [pyani.scripts.average_nucleotide_identity]: Running ANIb
+[INFO] [pyani.scripts.average_nucleotide_identity]: Writing BLAST output to JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output
+[INFO] [pyani.scripts.average_nucleotide_identity]: Fragmenting input files, and writing to JSpecies/Automated/Script_Results/pyani_ANIb
+[INFO] [pyani.scripts.average_nucleotide_identity]: Writing cache of fragment lengths to JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output/fraglengths.json
+[INFO] [pyani.scripts.average_nucleotide_identity]: Creating job dependency graph
+[INFO] [pyani.scripts.average_nucleotide_identity]: Running dependency graph with multiprocessing
+[INFO] [pyani.scripts.average_nucleotide_identity]: Command pool now running:
+[INFO] [pyani.scripts.average_nucleotide_identity]: makeblastdb -dbtype nucl -in data/pasa16.fasta -title pasa16 -out JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output/pasa16.fasta
+[INFO] [pyani.scripts.average_nucleotide_identity]: makeblastdb -dbtype nucl -in data/kara-mokiny_8.fasta -title kara-mokiny_8 -out JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output/kara-mokiny_8.fasta
+[INFO] [pyani.scripts.average_nucleotide_identity]: Command pool done.
+[INFO] [pyani.scripts.average_nucleotide_identity]: Command pool now running:
+[INFO] [pyani.scripts.average_nucleotide_identity]: blastn -out JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output/pasa16_vs_kara-mokiny_8.blast_tab -query JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output/pasa16-fragments.fasta -db JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output/kara-mokiny_8.fasta -xdrop_gap_final 150 -dust no -evalue 1e-15 -max_target_seqs 1 -outfmt '6 qseqid sseqid length mismatch pident nident qlen slen qstart qend sstart send positive ppos gaps' -task blastn
+[INFO] [pyani.scripts.average_nucleotide_identity]: blastn -out JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output/kara-mokiny_8_vs_pasa16.blast_tab -query JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output/kara-mokiny_8-fragments.fasta -db JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output/pasa16.fasta -xdrop_gap_final 150 -dust no -evalue 1e-15 -max_target_seqs 1 -outfmt '6 qseqid sseqid length mismatch pident nident qlen slen qstart qend sstart send positive ppos gaps' -task blastn
+[INFO] [pyani.scripts.average_nucleotide_identity]: Command pool done.
+[WARNING] [pyani.scripts.average_nucleotide_identity]: At least one BLAST run failed. ANIb may fail. Please investigate.
+[INFO] [pyani.scripts.average_nucleotide_identity]: Processing pairwise ANIb BLAST output.
+[INFO] [pyani.scripts.average_nucleotide_identity]: Compressing/deleting JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	Compressing output from JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output to JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output.tar.gz
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	Removing output directory JSpecies/Automated/Script_Results/pyani_ANIb/blastn_output
+[INFO] [pyani.scripts.average_nucleotide_identity]: Writing ANIb results to JSpecies/Automated/Script_Results/pyani_ANIb
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	JSpecies/Automated/Script_Results/pyani_ANIb/ANIb_alignment_lengths
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	JSpecies/Automated/Script_Results/pyani_ANIb/ANIb_percentage_identity
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	JSpecies/Automated/Script_Results/pyani_ANIb/ANIb_alignment_coverage
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	JSpecies/Automated/Script_Results/pyani_ANIb/ANIb_similarity_errors
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	JSpecies/Automated/Script_Results/pyani_ANIb/ANIb_hadamard
+[INFO] [pyani.scripts.average_nucleotide_identity]: Done: Sat Dec 12 19:55:39 2026.
+[INFO] [pyani.scripts.average_nucleotide_identity]: Time taken: 5.41s

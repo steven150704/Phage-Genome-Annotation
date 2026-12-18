@@ -1,0 +1,92 @@
+locus_tag	ftype	length_bp	gene	EC_number	COG	product
+POJNEBJH_00001	CDS	351		phrog_5465		hypothetical protein
+POJNEBJH_00002	CDS	399		phrog_4999		hypothetical protein
+POJNEBJH_00003	CDS	780		phrog_421		unknown function
+POJNEBJH_00004	CDS	438		phrog_5024		hypothetical protein
+POJNEBJH_00005	CDS	588		phrog_4784		hypothetical protein
+POJNEBJH_00006	CDS	933		phrog_4046		hypothetical protein
+POJNEBJH_00007	CDS	348		phrog_5213		hypothetical protein
+POJNEBJH_00008	CDS	312		phrog_28487		hypothetical protein
+POJNEBJH_00009	CDS	204		phrog_6668		hypothetical protein
+POJNEBJH_00010	CDS	324		phrog_5244		hypothetical protein
+POJNEBJH_00011	CDS	402		phrog_5124		hypothetical protein
+POJNEBJH_00012	CDS	2298		phrog_4660		minor head protein
+POJNEBJH_00013	CDS	837		phrog_324		head morphogenesis
+POJNEBJH_00014	CDS	207		phrog_2423		hypothetical protein
+POJNEBJH_00015	CDS	141		phrog_5611		hypothetical protein
+POJNEBJH_00016	CDS	1434		phrog_3778		head maturation protease
+POJNEBJH_00017	CDS	636		phrog_3645		virion structural protein
+POJNEBJH_00018	CDS	1149		phrog_264		major head protein
+POJNEBJH_00019	CDS	438		phrog_3714		hypothetical protein
+POJNEBJH_00020	CDS	468		phrog_302		virion structural protein
+POJNEBJH_00021	CDS	399		phrog_4475		head protein
+POJNEBJH_00022	CDS	552		phrog_4414		hypothetical protein
+POJNEBJH_00023	CDS	582		phrog_222		tail protein
+POJNEBJH_00024	CDS	1515		phrog_205		virion structural protein
+POJNEBJH_00025	CDS	453		phrog_2420		tail fiber protein
+POJNEBJH_00026	CDS	324		phrog_349		virion structural protein
+POJNEBJH_00027	CDS	351		phrog_120		baseplate protein
+POJNEBJH_00028	CDS	432		phrog_5228		hypothetical protein
+POJNEBJH_00029	CDS	504		phrog_2420		tail fiber protein
+POJNEBJH_00030	CDS	540		phrog_2580		tail fiber protein
+POJNEBJH_00031	CDS	594		phrog_2580		tail fiber protein
+POJNEBJH_00032	CDS	429		phrog_4627		hypothetical protein
+POJNEBJH_00033	CDS	2577		phrog_2013		lytic tail protein
+POJNEBJH_00034	CDS	864		phrog_196		virion structural protein
+POJNEBJH_00035	CDS	534		phrog_4774		hypothetical protein
+POJNEBJH_00036	CDS	666				hypothetical protein
+POJNEBJH_00037	CDS	1254		phrog_6		baseplate protein
+POJNEBJH_00038	CDS	1515		phrog_4797		hypothetical protein
+POJNEBJH_00039	CDS	2889		phrog_4900		tail protein
+POJNEBJH_00040	CDS	429		phrog_1795		tail fiber protein
+POJNEBJH_00041	CDS	663		phrog_181		endolysin
+POJNEBJH_00042	CDS	252		phrog_5165		hypothetical protein
+POJNEBJH_00043	CDS	912		phrog_114		ATP-dependent DNA ligase
+POJNEBJH_00044	CDS	555		phrog_1992		MazG-like pyrophosphatase
+POJNEBJH_00045	CDS	606		phrog_1544		hypothetical protein
+POJNEBJH_00046	CDS	900		phrog_2402		hypothetical protein
+POJNEBJH_00047	CDS	621		phrog_2378		hypothetical protein
+POJNEBJH_00048	CDS	1560		phrog_62		DNA helicase
+POJNEBJH_00049	CDS	411		phrog_2165		DNA helicase
+POJNEBJH_00050	CDS	3108		phrog_405		DNA polymerase
+POJNEBJH_00051	CDS	555		phrog_192		DNA polymerase exonuclease subunit
+POJNEBJH_00052	CDS	1017		phrog_4889		polynucleotide kinase/phosphorylase
+POJNEBJH_00053	CDS	192		phrog_5379		hypothetical protein
+POJNEBJH_00054	CDS	918		phrog_85		thymidylate synthase
+POJNEBJH_00055	CDS	207		phrog_5109		hypothetical protein
+POJNEBJH_00056	CDS	231		phrog_4948		hypothetical protein
+POJNEBJH_00057	CDS	219		phrog_5103		tail assembly chaperone
+POJNEBJH_00058	CDS	219		phrog_5074		hypothetical protein
+POJNEBJH_00059	CDS	231		phrog_3633		hypothetical protein
+POJNEBJH_00060	CDS	1002		phrog_4828		hypothetical protein
+POJNEBJH_00061	CDS	894		phrog_4765		hypothetical protein
+POJNEBJH_00062	CDS	1188		phrog_325		Dda-like helicase
+POJNEBJH_00063	CDS	423		phrog_5007		hypothetical protein
+POJNEBJH_00064	CDS	786		phrog_5096		hypothetical protein
+POJNEBJH_00065	CDS	1344		phrog_5310		hypothetical protein
+POJNEBJH_00066	CDS	411		phrog_5040		hypothetical protein
+POJNEBJH_00067	CDS	1077		phrog_4861		DNA primase
+POJNEBJH_00068	CDS	186		phrog_4990		hypothetical protein
+POJNEBJH_00069	CDS	1740		phrog_4630		DNA primase
+POJNEBJH_00070	CDS	570		phrog_4783		hypothetical protein
+POJNEBJH_00071	CDS	615		phrog_4730		hypothetical protein
+POJNEBJH_00072	CDS	690		phrog_4986		hypothetical protein
+POJNEBJH_00073	CDS	240		phrog_23682		hypothetical protein
+POJNEBJH_00074	CDS	312		phrog_5199		hypothetical protein
+POJNEBJH_00075	CDS	222		phrog_3197		hypothetical protein
+POJNEBJH_00076	CDS	225		phrog_5267		hypothetical protein
+POJNEBJH_00077	CDS	330		phrog_5896		hypothetical protein
+POJNEBJH_00078	CDS	645		phrog_4796		hypothetical protein
+POJNEBJH_00079	CDS	213		phrog_2358		hypothetical protein
+POJNEBJH_00080	CDS	201		phrog_4686		hypothetical protein
+POJNEBJH_00081	CDS	216		phrog_4985		hypothetical protein
+POJNEBJH_00082	CDS	201		phrog_5037		hypothetical protein
+POJNEBJH_00083	CDS	252		phrog_5496		hypothetical protein
+POJNEBJH_00084	CDS	213				hypothetical protein
+POJNEBJH_00085	CDS	231		phrog_36638		hypothetical protein
+POJNEBJH_00086	CDS	189		phrog_5856		hypothetical protein
+POJNEBJH_00087	CDS	687		phrog_5834		tail length tape measure protein
+POJNEBJH_00088	CDS	303		phrog_5721		hypothetical protein
+POJNEBJH_00089	CDS	147		phrog_7031		hypothetical protein
+POJNEBJH_00090	CDS	1383			COG1783	putative protein
+POJNEBJH_00091	CDS	384		phrog_5237		hypothetical protein

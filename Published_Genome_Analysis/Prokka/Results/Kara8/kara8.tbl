@@ -1,0 +1,543 @@
+>Feature OP310974.1
+543	193	CDS
+			EC_number	phrog_5465
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5465
+			locus_tag	POJNEBJH_00001
+			product	hypothetical protein
+985	587	CDS
+			EC_number	phrog_4999
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4999
+			locus_tag	POJNEBJH_00002
+			product	hypothetical protein
+1767	988	CDS
+			EC_number	phrog_421
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_421
+			locus_tag	POJNEBJH_00003
+			product	unknown function
+2290	1853	CDS
+			EC_number	phrog_5024
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5024
+			locus_tag	POJNEBJH_00004
+			product	hypothetical protein
+2894	2307	CDS
+			EC_number	phrog_4784
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4784
+			locus_tag	POJNEBJH_00005
+			product	hypothetical protein
+3928	2996	CDS
+			EC_number	phrog_4046
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4046
+			locus_tag	POJNEBJH_00006
+			product	hypothetical protein
+4379	4032	CDS
+			EC_number	phrog_5213
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5213
+			locus_tag	POJNEBJH_00007
+			product	hypothetical protein
+4939	4628	CDS
+			EC_number	phrog_28487
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_28487
+			locus_tag	POJNEBJH_00008
+			product	hypothetical protein
+5148	4945	CDS
+			EC_number	phrog_6668
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_6668
+			locus_tag	POJNEBJH_00009
+			product	hypothetical protein
+5468	5145	CDS
+			EC_number	phrog_5244
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5244
+			locus_tag	POJNEBJH_00010
+			product	hypothetical protein
+5901	5500	CDS
+			EC_number	phrog_5124
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5124
+			locus_tag	POJNEBJH_00011
+			product	hypothetical protein
+6082	8379	CDS
+			EC_number	phrog_4660
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4660
+			locus_tag	POJNEBJH_00012
+			product	minor head protein
+8379	9215	CDS
+			EC_number	phrog_324
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_324
+			locus_tag	POJNEBJH_00013
+			product	head morphogenesis
+9234	9440	CDS
+			EC_number	phrog_2423
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2423
+			locus_tag	POJNEBJH_00014
+			product	hypothetical protein
+9437	9577	CDS
+			EC_number	phrog_5611
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5611
+			locus_tag	POJNEBJH_00015
+			product	hypothetical protein
+10091	11524	CDS
+			EC_number	phrog_3778
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_3778
+			locus_tag	POJNEBJH_00016
+			product	head maturation protease
+11528	12163	CDS
+			EC_number	phrog_3645
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_3645
+			locus_tag	POJNEBJH_00017
+			product	virion structural protein
+12173	13321	CDS
+			EC_number	phrog_264
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_264
+			locus_tag	POJNEBJH_00018
+			product	major head protein
+13423	13860	CDS
+			EC_number	phrog_3714
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_3714
+			locus_tag	POJNEBJH_00019
+			product	hypothetical protein
+13875	14342	CDS
+			EC_number	phrog_302
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_302
+			locus_tag	POJNEBJH_00020
+			product	virion structural protein
+14339	14737	CDS
+			EC_number	phrog_4475
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4475
+			locus_tag	POJNEBJH_00021
+			product	head protein
+14745	15296	CDS
+			EC_number	phrog_4414
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4414
+			locus_tag	POJNEBJH_00022
+			product	hypothetical protein
+15293	15874	CDS
+			EC_number	phrog_222
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_222
+			locus_tag	POJNEBJH_00023
+			product	tail protein
+15890	17404	CDS
+			EC_number	phrog_205
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_205
+			locus_tag	POJNEBJH_00024
+			product	virion structural protein
+17463	17915	CDS
+			EC_number	phrog_2420
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2420
+			locus_tag	POJNEBJH_00025
+			product	tail fiber protein
+17915	18238	CDS
+			EC_number	phrog_349
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_349
+			locus_tag	POJNEBJH_00026
+			product	virion structural protein
+18235	18585	CDS
+			EC_number	phrog_120
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_120
+			locus_tag	POJNEBJH_00027
+			product	baseplate protein
+18587	19018	CDS
+			EC_number	phrog_5228
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5228
+			locus_tag	POJNEBJH_00028
+			product	hypothetical protein
+19028	19531	CDS
+			EC_number	phrog_2420
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2420
+			locus_tag	POJNEBJH_00029
+			product	tail fiber protein
+19531	20070	CDS
+			EC_number	phrog_2580
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2580
+			locus_tag	POJNEBJH_00030
+			product	tail fiber protein
+20079	20672	CDS
+			EC_number	phrog_2580
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2580
+			locus_tag	POJNEBJH_00031
+			product	tail fiber protein
+20682	21110	CDS
+			EC_number	phrog_4627
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4627
+			locus_tag	POJNEBJH_00032
+			product	hypothetical protein
+21114	23690	CDS
+			EC_number	phrog_2013
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2013
+			locus_tag	POJNEBJH_00033
+			product	lytic tail protein
+23690	24553	CDS
+			EC_number	phrog_196
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_196
+			locus_tag	POJNEBJH_00034
+			product	virion structural protein
+24553	25086	CDS
+			EC_number	phrog_4774
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4774
+			locus_tag	POJNEBJH_00035
+			product	hypothetical protein
+25142	25807	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	POJNEBJH_00036
+			product	hypothetical protein
+25864	27117	CDS
+			EC_number	phrog_6
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_6
+			locus_tag	POJNEBJH_00037
+			product	baseplate protein
+27114	28628	CDS
+			EC_number	phrog_4797
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4797
+			locus_tag	POJNEBJH_00038
+			product	hypothetical protein
+28633	31521	CDS
+			EC_number	phrog_4900
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4900
+			locus_tag	POJNEBJH_00039
+			product	tail protein
+31523	31951	CDS
+			EC_number	phrog_1795
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_1795
+			locus_tag	POJNEBJH_00040
+			product	tail fiber protein
+31951	32613	CDS
+			EC_number	phrog_181
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_181
+			locus_tag	POJNEBJH_00041
+			product	endolysin
+32888	32637	CDS
+			EC_number	phrog_5165
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5165
+			locus_tag	POJNEBJH_00042
+			product	hypothetical protein
+34079	33168	CDS
+			EC_number	phrog_114
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_114
+			locus_tag	POJNEBJH_00043
+			product	ATP-dependent DNA ligase
+34688	34134	CDS
+			EC_number	phrog_1992
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_1992
+			locus_tag	POJNEBJH_00044
+			product	MazG-like pyrophosphatase
+35290	34685	CDS
+			EC_number	phrog_1544
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_1544
+			locus_tag	POJNEBJH_00045
+			product	hypothetical protein
+36246	35347	CDS
+			EC_number	phrog_2402
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2402
+			locus_tag	POJNEBJH_00046
+			product	hypothetical protein
+36955	36335	CDS
+			EC_number	phrog_2378
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2378
+			locus_tag	POJNEBJH_00047
+			product	hypothetical protein
+38609	37050	CDS
+			EC_number	phrog_62
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_62
+			locus_tag	POJNEBJH_00048
+			product	DNA helicase
+39016	38606	CDS
+			EC_number	phrog_2165
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2165
+			locus_tag	POJNEBJH_00049
+			product	DNA helicase
+42116	39009	CDS
+			EC_number	phrog_405
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_405
+			locus_tag	POJNEBJH_00050
+			product	DNA polymerase
+42670	42116	CDS
+			EC_number	phrog_192
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_192
+			locus_tag	POJNEBJH_00051
+			product	DNA polymerase exonuclease subunit
+43762	42746	CDS
+			EC_number	phrog_4889
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4889
+			locus_tag	POJNEBJH_00052
+			product	polynucleotide kinase/phosphorylase
+43956	43765	CDS
+			EC_number	phrog_5379
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5379
+			locus_tag	POJNEBJH_00053
+			product	hypothetical protein
+44875	43958	CDS
+			EC_number	phrog_85
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_85
+			locus_tag	POJNEBJH_00054
+			product	thymidylate synthase
+45081	44875	CDS
+			EC_number	phrog_5109
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5109
+			locus_tag	POJNEBJH_00055
+			product	hypothetical protein
+45319	45089	CDS
+			EC_number	phrog_4948
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4948
+			locus_tag	POJNEBJH_00056
+			product	hypothetical protein
+45570	45352	CDS
+			EC_number	phrog_5103
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5103
+			locus_tag	POJNEBJH_00057
+			product	tail assembly chaperone
+45772	45554	CDS
+			EC_number	phrog_5074
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5074
+			locus_tag	POJNEBJH_00058
+			product	hypothetical protein
+46002	45772	CDS
+			EC_number	phrog_3633
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_3633
+			locus_tag	POJNEBJH_00059
+			product	hypothetical protein
+47091	46090	CDS
+			EC_number	phrog_4828
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4828
+			locus_tag	POJNEBJH_00060
+			product	hypothetical protein
+48089	47196	CDS
+			EC_number	phrog_4765
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4765
+			locus_tag	POJNEBJH_00061
+			product	hypothetical protein
+49437	48250	CDS
+			EC_number	phrog_325
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_325
+			locus_tag	POJNEBJH_00062
+			product	Dda-like helicase
+49846	49424	CDS
+			EC_number	phrog_5007
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5007
+			locus_tag	POJNEBJH_00063
+			product	hypothetical protein
+50015	50800	CDS
+			EC_number	phrog_5096
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5096
+			locus_tag	POJNEBJH_00064
+			product	hypothetical protein
+50811	52154	CDS
+			EC_number	phrog_5310
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5310
+			locus_tag	POJNEBJH_00065
+			product	hypothetical protein
+52217	52627	CDS
+			EC_number	phrog_5040
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5040
+			locus_tag	POJNEBJH_00066
+			product	hypothetical protein
+52624	53700	CDS
+			EC_number	phrog_4861
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4861
+			locus_tag	POJNEBJH_00067
+			product	DNA primase
+53706	53891	CDS
+			EC_number	phrog_4990
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4990
+			locus_tag	POJNEBJH_00068
+			product	hypothetical protein
+54039	55778	CDS
+			EC_number	phrog_4630
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4630
+			locus_tag	POJNEBJH_00069
+			product	DNA primase
+56741	57310	CDS
+			EC_number	phrog_4783
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4783
+			locus_tag	POJNEBJH_00070
+			product	hypothetical protein
+58090	57476	CDS
+			EC_number	phrog_4730
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4730
+			locus_tag	POJNEBJH_00071
+			product	hypothetical protein
+58969	58280	CDS
+			EC_number	phrog_4986
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4986
+			locus_tag	POJNEBJH_00072
+			product	hypothetical protein
+59213	58974	CDS
+			EC_number	phrog_23682
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_23682
+			locus_tag	POJNEBJH_00073
+			product	hypothetical protein
+59532	59221	CDS
+			EC_number	phrog_5199
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5199
+			locus_tag	POJNEBJH_00074
+			product	hypothetical protein
+59806	59585	CDS
+			EC_number	phrog_3197
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_3197
+			locus_tag	POJNEBJH_00075
+			product	hypothetical protein
+60086	59862	CDS
+			EC_number	phrog_5267
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5267
+			locus_tag	POJNEBJH_00076
+			product	hypothetical protein
+60477	60148	CDS
+			EC_number	phrog_5896
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5896
+			locus_tag	POJNEBJH_00077
+			product	hypothetical protein
+61122	60478	CDS
+			EC_number	phrog_4796
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4796
+			locus_tag	POJNEBJH_00078
+			product	hypothetical protein
+61366	61154	CDS
+			EC_number	phrog_2358
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2358
+			locus_tag	POJNEBJH_00079
+			product	hypothetical protein
+61563	61363	CDS
+			EC_number	phrog_4686
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4686
+			locus_tag	POJNEBJH_00080
+			product	hypothetical protein
+61775	61560	CDS
+			EC_number	phrog_4985
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4985
+			locus_tag	POJNEBJH_00081
+			product	hypothetical protein
+61972	61772	CDS
+			EC_number	phrog_5037
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5037
+			locus_tag	POJNEBJH_00082
+			product	hypothetical protein
+62220	61969	CDS
+			EC_number	phrog_5496
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5496
+			locus_tag	POJNEBJH_00083
+			product	hypothetical protein
+62546	62334	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	POJNEBJH_00084
+			product	hypothetical protein
+62820	62590	CDS
+			EC_number	phrog_36638
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_36638
+			locus_tag	POJNEBJH_00085
+			product	hypothetical protein
+63089	62901	CDS
+			EC_number	phrog_5856
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5856
+			locus_tag	POJNEBJH_00086
+			product	hypothetical protein
+63778	63092	CDS
+			EC_number	phrog_5834
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5834
+			locus_tag	POJNEBJH_00087
+			product	tail length tape measure protein
+64135	63833	CDS
+			EC_number	phrog_5721
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5721
+			locus_tag	POJNEBJH_00088
+			product	hypothetical protein
+64293	64147	CDS
+			EC_number	phrog_7031
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_7031
+			locus_tag	POJNEBJH_00089
+			product	hypothetical protein
+64469	65851	CDS
+			db_xref	COG:COG1783
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P44184
+			locus_tag	POJNEBJH_00090
+			product	putative protein
+66271	65888	CDS
+			EC_number	phrog_5237
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5237
+			locus_tag	POJNEBJH_00091
+			product	hypothetical protein

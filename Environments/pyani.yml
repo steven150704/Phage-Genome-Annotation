@@ -1,0 +1,6 @@
+name: pyani
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - pyani=0.2.13.1

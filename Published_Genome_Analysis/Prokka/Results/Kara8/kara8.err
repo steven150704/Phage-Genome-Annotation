@@ -1,0 +1,582 @@
+Discrepancy Report Results
+
+Summary
+FATAL: MISSING_PROTEIN_ID:91 proteins have invalid IDs.
+DISC_SOURCE_QUALS_ASNDISC:strain (all present, all unique)
+DISC_SOURCE_QUALS_ASNDISC:taxname (all present, all unique)
+DISC_FEATURE_COUNT:CDS: 91 present
+DISC_COUNT_NUCLEOTIDES:1 nucleotide Bioseqs are present
+FEATURE_LOCATION_CONFLICT:91 features have inconsistent gene locations.
+OVERLAPPING_CDS:4 coding regions overlap another coding region with a similar or identical name.
+FATAL: EC_NUMBER_ON_UNKNOWN_PROTEIN:54 protein features have an EC number and a protein name of 'unknown protein' or 'hypothetical protein'
+DISC_QUALITY_SCORES:Quality scores are missing on all sequences.
+ONCALLER_COMMENT_PRESENT:1 comment descriptors were found (all same)
+SHORT_PROT_SEQUENCES:2 protein sequences are shorter than 50 aa.
+MISSING_GENOMEASSEMBLY_COMMENTS:1 bioseqs are missing GenomeAssembly structured comments
+MOLTYPE_NOT_MRNA:1 molecule types are not set as mRNA.
+TECHNIQUE_NOT_TSA:1 technique are not set as TSA
+MISSING_STRUCTURED_COMMENT:1 sequences do not include structured comments.
+MISSING_PROJECT:92 sequences do not include project.
+DISC_INCONSISTENT_MOLINFO_TECH:Molinfo Technique Report (some missing, all same)
+
+
+Detailed Report
+
+FATAL: DiscRep_ALL:MISSING_PROTEIN_ID::91 proteins have invalid IDs.
+kara8/kara8:OP310974.1_1 (length 116)
+kara8/kara8:OP310974.1_2 (length 132)
+kara8/kara8:OP310974.1_3 (length 259)
+kara8/kara8:OP310974.1_4 (length 145)
+kara8/kara8:OP310974.1_5 (length 195)
+kara8/kara8:OP310974.1_6 (length 310)
+kara8/kara8:OP310974.1_7 (length 115)
+kara8/kara8:OP310974.1_8 (length 103)
+kara8/kara8:OP310974.1_9 (length 67)
+kara8/kara8:OP310974.1_10 (length 107)
+kara8/kara8:OP310974.1_11 (length 133)
+kara8/kara8:OP310974.1_12 (length 765)
+kara8/kara8:OP310974.1_13 (length 278)
+kara8/kara8:OP310974.1_14 (length 68)
+kara8/kara8:OP310974.1_15 (length 46)
+kara8/kara8:OP310974.1_16 (length 477)
+kara8/kara8:OP310974.1_17 (length 211)
+kara8/kara8:OP310974.1_18 (length 382)
+kara8/kara8:OP310974.1_19 (length 145)
+kara8/kara8:OP310974.1_20 (length 155)
+kara8/kara8:OP310974.1_21 (length 132)
+kara8/kara8:OP310974.1_22 (length 183)
+kara8/kara8:OP310974.1_23 (length 193)
+kara8/kara8:OP310974.1_24 (length 504)
+kara8/kara8:OP310974.1_25 (length 150)
+kara8/kara8:OP310974.1_26 (length 107)
+kara8/kara8:OP310974.1_27 (length 116)
+kara8/kara8:OP310974.1_28 (length 143)
+kara8/kara8:OP310974.1_29 (length 167)
+kara8/kara8:OP310974.1_30 (length 179)
+kara8/kara8:OP310974.1_31 (length 197)
+kara8/kara8:OP310974.1_32 (length 142)
+kara8/kara8:OP310974.1_33 (length 858)
+kara8/kara8:OP310974.1_34 (length 287)
+kara8/kara8:OP310974.1_35 (length 177)
+kara8/kara8:OP310974.1_36 (length 221)
+kara8/kara8:OP310974.1_37 (length 417)
+kara8/kara8:OP310974.1_38 (length 504)
+kara8/kara8:OP310974.1_39 (length 962)
+kara8/kara8:OP310974.1_40 (length 142)
+kara8/kara8:OP310974.1_41 (length 220)
+kara8/kara8:OP310974.1_42 (length 83)
+kara8/kara8:OP310974.1_43 (length 303)
+kara8/kara8:OP310974.1_44 (length 184)
+kara8/kara8:OP310974.1_45 (length 201)
+kara8/kara8:OP310974.1_46 (length 299)
+kara8/kara8:OP310974.1_47 (length 206)
+kara8/kara8:OP310974.1_48 (length 519)
+kara8/kara8:OP310974.1_49 (length 136)
+kara8/kara8:OP310974.1_50 (length 1035)
+kara8/kara8:OP310974.1_51 (length 184)
+kara8/kara8:OP310974.1_52 (length 338)
+kara8/kara8:OP310974.1_53 (length 63)
+kara8/kara8:OP310974.1_54 (length 305)
+kara8/kara8:OP310974.1_55 (length 68)
+kara8/kara8:OP310974.1_56 (length 76)
+kara8/kara8:OP310974.1_57 (length 72)
+kara8/kara8:OP310974.1_58 (length 72)
+kara8/kara8:OP310974.1_59 (length 76)
+kara8/kara8:OP310974.1_60 (length 333)
+kara8/kara8:OP310974.1_61 (length 297)
+kara8/kara8:OP310974.1_62 (length 395)
+kara8/kara8:OP310974.1_63 (length 140)
+kara8/kara8:OP310974.1_64 (length 261)
+kara8/kara8:OP310974.1_65 (length 447)
+kara8/kara8:OP310974.1_66 (length 136)
+kara8/kara8:OP310974.1_67 (length 358)
+kara8/kara8:OP310974.1_68 (length 61)
+kara8/kara8:OP310974.1_69 (length 579)
+kara8/kara8:OP310974.1_70 (length 189)
+kara8/kara8:OP310974.1_71 (length 204)
+kara8/kara8:OP310974.1_72 (length 229)
+kara8/kara8:OP310974.1_73 (length 79)
+kara8/kara8:OP310974.1_74 (length 103)
+kara8/kara8:OP310974.1_75 (length 73)
+kara8/kara8:OP310974.1_76 (length 74)
+kara8/kara8:OP310974.1_77 (length 109)
+kara8/kara8:OP310974.1_78 (length 214)
+kara8/kara8:OP310974.1_79 (length 70)
+kara8/kara8:OP310974.1_80 (length 66)
+kara8/kara8:OP310974.1_81 (length 71)
+kara8/kara8:OP310974.1_82 (length 66)
+kara8/kara8:OP310974.1_83 (length 83)
+kara8/kara8:OP310974.1_84 (length 70)
+kara8/kara8:OP310974.1_85 (length 76)
+kara8/kara8:OP310974.1_86 (length 62)
+kara8/kara8:OP310974.1_87 (length 228)
+kara8/kara8:OP310974.1_88 (length 100)
+kara8/kara8:OP310974.1_89 (length 48)
+kara8/kara8:OP310974.1_90 (length 460)
+kara8/kara8:OP310974.1_91 (length 127)
+
+DiscRep_ALL:DISC_SOURCE_QUALS_ASNDISC::strain (all present, all unique)
+DiscRep_SUB:DISC_SOURCE_QUALS_ASNDISC::1 sources have unique values for strain
+DiscRep_ALL:DISC_SOURCE_QUALS_ASNDISC::taxname (all present, all unique)
+DiscRep_SUB:DISC_SOURCE_QUALS_ASNDISC::1 sources have unique values for taxname
+DiscRep_ALL:DISC_FEATURE_COUNT::CDS: 91 present
+DiscRep_ALL:DISC_COUNT_NUCLEOTIDES::1 nucleotide Bioseqs are present
+kara8/kara8:OP310974.1 (length 66420)
+
+DiscRep_ALL:FEATURE_LOCATION_CONFLICT::91 features have inconsistent gene locations.
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c543-193	POJNEBJH_00001
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c985-587	POJNEBJH_00002
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c1767-988	POJNEBJH_00003
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c2290-1853	POJNEBJH_00004
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c2894-2307	POJNEBJH_00005
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c3928-2996	POJNEBJH_00006
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c4379-4032	POJNEBJH_00007
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c4939-4628	POJNEBJH_00008
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c5148-4945	POJNEBJH_00009
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c5468-5145	POJNEBJH_00010
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c5901-5500	POJNEBJH_00011
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	minor head protein	OP310974.1:6082-8379	POJNEBJH_00012
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	head morphogenesis	OP310974.1:8379-9215	POJNEBJH_00013
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:9234-9440	POJNEBJH_00014
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:9437-9577	POJNEBJH_00015
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	head maturation protease	OP310974.1:10091-11524	POJNEBJH_00016
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	virion structural protein	OP310974.1:11528-12163	POJNEBJH_00017
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	major head protein	OP310974.1:12173-13321	POJNEBJH_00018
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:13423-13860	POJNEBJH_00019
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	virion structural protein	OP310974.1:13875-14342	POJNEBJH_00020
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	head protein	OP310974.1:14339-14737	POJNEBJH_00021
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:14745-15296	POJNEBJH_00022
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail protein	OP310974.1:15293-15874	POJNEBJH_00023
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	virion structural protein	OP310974.1:15890-17404	POJNEBJH_00024
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail fiber protein	OP310974.1:17463-17915	POJNEBJH_00025
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	virion structural protein	OP310974.1:17915-18238	POJNEBJH_00026
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	baseplate protein	OP310974.1:18235-18585	POJNEBJH_00027
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:18587-19018	POJNEBJH_00028
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail fiber protein	OP310974.1:19028-19531	POJNEBJH_00029
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail fiber protein	OP310974.1:19531-20070	POJNEBJH_00030
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail fiber protein	OP310974.1:20079-20672	POJNEBJH_00031
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:20682-21110	POJNEBJH_00032
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	lytic tail protein	OP310974.1:21114-23690	POJNEBJH_00033
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	virion structural protein	OP310974.1:23690-24553	POJNEBJH_00034
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:24553-25086	POJNEBJH_00035
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:25142-25807	POJNEBJH_00036
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	baseplate protein	OP310974.1:25864-27117	POJNEBJH_00037
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:27114-28628	POJNEBJH_00038
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail protein	OP310974.1:28633-31521	POJNEBJH_00039
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail fiber protein	OP310974.1:31523-31951	POJNEBJH_00040
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	endolysin	OP310974.1:31951-32613	POJNEBJH_00041
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c32888-32637	POJNEBJH_00042
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	ATP-dependent DNA ligase	OP310974.1:c34079-33168	POJNEBJH_00043
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	MazG-like pyrophosphatase	OP310974.1:c34688-34134	POJNEBJH_00044
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c35290-34685	POJNEBJH_00045
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c36246-35347	POJNEBJH_00046
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c36955-36335	POJNEBJH_00047
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA helicase	OP310974.1:c38609-37050	POJNEBJH_00048
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA helicase	OP310974.1:c39016-38606	POJNEBJH_00049
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA polymerase	OP310974.1:c42116-39009	POJNEBJH_00050
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA polymerase exonuclease subunit	OP310974.1:c42670-42116	POJNEBJH_00051
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	polynucleotide kinase/phosphorylase	OP310974.1:c43762-42746	POJNEBJH_00052
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c43956-43765	POJNEBJH_00053
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	thymidylate synthase	OP310974.1:c44875-43958	POJNEBJH_00054
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c45081-44875	POJNEBJH_00055
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c45319-45089	POJNEBJH_00056
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail assembly chaperone	OP310974.1:c45570-45352	POJNEBJH_00057
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c45772-45554	POJNEBJH_00058
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c46002-45772	POJNEBJH_00059
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c47091-46090	POJNEBJH_00060
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c48089-47196	POJNEBJH_00061
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	Dda-like helicase	OP310974.1:c49437-48250	POJNEBJH_00062
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c49846-49424	POJNEBJH_00063
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:50015-50800	POJNEBJH_00064
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:50811-52154	POJNEBJH_00065
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:52217-52627	POJNEBJH_00066
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA primase	OP310974.1:52624-53700	POJNEBJH_00067
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:53706-53891	POJNEBJH_00068
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA primase	OP310974.1:54039-55778	POJNEBJH_00069
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:56741-57310	POJNEBJH_00070
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c58090-57476	POJNEBJH_00071
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c58969-58280	POJNEBJH_00072
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c59213-58974	POJNEBJH_00073
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c59532-59221	POJNEBJH_00074
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c59806-59585	POJNEBJH_00075
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c60086-59862	POJNEBJH_00076
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c60477-60148	POJNEBJH_00077
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c61122-60478	POJNEBJH_00078
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c61366-61154	POJNEBJH_00079
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c61563-61363	POJNEBJH_00080
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c61775-61560	POJNEBJH_00081
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c61972-61772	POJNEBJH_00082
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c62220-61969	POJNEBJH_00083
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c62546-62334	POJNEBJH_00084
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c62820-62590	POJNEBJH_00085
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c63089-62901	POJNEBJH_00086
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail length tape measure protein	OP310974.1:c63778-63092	POJNEBJH_00087
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c64135-63833	POJNEBJH_00088
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c64293-64147	POJNEBJH_00089
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:64469-65851	POJNEBJH_00090
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c66271-65888	POJNEBJH_00091
+
+DiscRep_ALL:OVERLAPPING_CDS::4 coding regions overlap another coding region with a similar or identical name.
+DiscRep_SUB:OVERLAPPING_CDS::4 coding regions overlap another coding region with a similar or identical name that do not have the appropriate note text
+kara8/kara8:CDS	tail fiber protein	OP310974.1:19028-19531	POJNEBJH_00029
+kara8/kara8:CDS	tail fiber protein	OP310974.1:19531-20070	POJNEBJH_00030
+kara8/kara8:CDS	DNA helicase	OP310974.1:c38609-37050	POJNEBJH_00048
+kara8/kara8:CDS	DNA helicase	OP310974.1:c39016-38606	POJNEBJH_00049
+
+FATAL: DiscRep_ALL:EC_NUMBER_ON_UNKNOWN_PROTEIN::54 proteires have an EC nan EC number and a protein name of 'unknown protein' or 'hypothetical protein'
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c543-193	POJNEBJH_00001
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c985-587	POJNEBJH_00002
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c1767-988	POJNEBJH_00003
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c2290-1853	POJNEBJH_00004
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c2894-2307	POJNEBJH_00005
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c3928-2996	POJNEBJH_00006
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c4379-4032	POJNEBJH_00007
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c4939-4628	POJNEBJH_00008
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c5148-4945	POJNEBJH_00009
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c5468-5145	POJNEBJH_00010
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c5901-5500	POJNEBJH_00011
+kara8/kara8:CDS	hypothetical protein	OP310974.1:9234-9440	POJNEBJH_00014
+kara8/kara8:CDS	hypothetical protein	OP310974.1:9437-9577	POJNEBJH_00015
+kara8/kara8:CDS	hypothetical protein	OP310974.1:13423-13860	POJNEBJH_00019
+kara8/kara8:CDS	hypothetical protein	OP310974.1:14745-15296	POJNEBJH_00022
+kara8/kara8:CDS	hypothetical protein	OP310974.1:18587-19018	POJNEBJH_00028
+kara8/kara8:CDS	hypothetical protein	OP310974.1:20682-21110	POJNEBJH_00032
+kara8/kara8:CDS	hypothetical protein	OP310974.1:24553-25086	POJNEBJH_00035
+kara8/kara8:CDS	hypothetical protein	OP310974.1:27114-28628	POJNEBJH_00038
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c32888-32637	POJNEBJH_00042
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c35290-34685	POJNEBJH_00045
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c36246-35347	POJNEBJH_00046
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c36955-36335	POJNEBJH_00047
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c43956-43765	POJNEBJH_00053
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c45081-44875	POJNEBJH_00055
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c45319-45089	POJNEBJH_00056
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c45772-45554	POJNEBJH_00058
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c46002-45772	POJNEBJH_00059
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c47091-46090	POJNEBJH_00060
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c48089-47196	POJNEBJH_00061
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c49846-49424	POJNEBJH_00063
+kara8/kara8:CDS	hypothetical protein	OP310974.1:50015-50800	POJNEBJH_00064
+kara8/kara8:CDS	hypothetical protein	OP310974.1:50811-52154	POJNEBJH_00065
+kara8/kara8:CDS	hypothetical protein	OP310974.1:52217-52627	POJNEBJH_00066
+kara8/kara8:CDS	hypothetical protein	OP310974.1:53706-53891	POJNEBJH_00068
+kara8/kara8:CDS	hypothetical protein	OP310974.1:56741-57310	POJNEBJH_00070
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c58090-57476	POJNEBJH_00071
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c58969-58280	POJNEBJH_00072
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c59213-58974	POJNEBJH_00073
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c59532-59221	POJNEBJH_00074
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c59806-59585	POJNEBJH_00075
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c60086-59862	POJNEBJH_00076
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c60477-60148	POJNEBJH_00077
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c61122-60478	POJNEBJH_00078
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c61366-61154	POJNEBJH_00079
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c61563-61363	POJNEBJH_00080
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c61775-61560	POJNEBJH_00081
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c61972-61772	POJNEBJH_00082
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c62220-61969	POJNEBJH_00083
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c62820-62590	POJNEBJH_00085
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c63089-62901	POJNEBJH_00086
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c64135-63833	POJNEBJH_00088
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c64293-64147	POJNEBJH_00089
+kara8/kara8:CDS	hypothetical protein	OP310974.1:c66271-65888	POJNEBJH_00091
+
+DiscRep_ALL:DISC_QUALITY_SCORES::Quality scores are missing on all sequences.
+
+DiscRep_ALL:ONCALLER_COMMENT_PRESENT::1 comment descriptors were found (all same)
+kara8/kara8:OP310974.1:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+
+DiscRep_ALL:SHORT_PROT_SEQUENCES::2 protein sequences are shorter than 50 aa.
+kara8/kara8:OP310974.1_15 (length 46)
+kara8/kara8:OP310974.1_89 (length 48)
+
+DiscRep_ALL:MISSING_GENOMEASSEMBLY_COMMENTS::1 bioseqs are missing GenomeAssembly structured comments
+kara8/kara8:OP310974.1 (length 66420)
+
+DiscRep_ALL:MOLTYPE_NOT_MRNA::1 molecule types are not set as mRNA.
+kara8/kara8:OP310974.1 (length 66420)
+
+DiscRep_ALL:TECHNIQUE_NOT_TSA::1 technique are not set as TSA
+kara8/kara8:OP310974.1 (length 66420)
+
+DiscRep_ALL:MISSING_STRUCTURED_COMMENT::1 sequences do not include structured comments.
+kara8/kara8:OP310974.1 (length 66420)
+
+DiscRep_ALL:MISSING_PROJECT::92 sequences do not include project.
+kara8/kara8:OP310974.1 (length 66420)
+kara8/kara8:OP310974.1_1 (length 116)
+kara8/kara8:OP310974.1_2 (length 132)
+kara8/kara8:OP310974.1_3 (length 259)
+kara8/kara8:OP310974.1_4 (length 145)
+kara8/kara8:OP310974.1_5 (length 195)
+kara8/kara8:OP310974.1_6 (length 310)
+kara8/kara8:OP310974.1_7 (length 115)
+kara8/kara8:OP310974.1_8 (length 103)
+kara8/kara8:OP310974.1_9 (length 67)
+kara8/kara8:OP310974.1_10 (length 107)
+kara8/kara8:OP310974.1_11 (length 133)
+kara8/kara8:OP310974.1_12 (length 765)
+kara8/kara8:OP310974.1_13 (length 278)
+kara8/kara8:OP310974.1_14 (length 68)
+kara8/kara8:OP310974.1_15 (length 46)
+kara8/kara8:OP310974.1_16 (length 477)
+kara8/kara8:OP310974.1_17 (length 211)
+kara8/kara8:OP310974.1_18 (length 382)
+kara8/kara8:OP310974.1_19 (length 145)
+kara8/kara8:OP310974.1_20 (length 155)
+kara8/kara8:OP310974.1_21 (length 132)
+kara8/kara8:OP310974.1_22 (length 183)
+kara8/kara8:OP310974.1_23 (length 193)
+kara8/kara8:OP310974.1_24 (length 504)
+kara8/kara8:OP310974.1_25 (length 150)
+kara8/kara8:OP310974.1_26 (length 107)
+kara8/kara8:OP310974.1_27 (length 116)
+kara8/kara8:OP310974.1_28 (length 143)
+kara8/kara8:OP310974.1_29 (length 167)
+kara8/kara8:OP310974.1_30 (length 179)
+kara8/kara8:OP310974.1_31 (length 197)
+kara8/kara8:OP310974.1_32 (length 142)
+kara8/kara8:OP310974.1_33 (length 858)
+kara8/kara8:OP310974.1_34 (length 287)
+kara8/kara8:OP310974.1_35 (length 177)
+kara8/kara8:OP310974.1_36 (length 221)
+kara8/kara8:OP310974.1_37 (length 417)
+kara8/kara8:OP310974.1_38 (length 504)
+kara8/kara8:OP310974.1_39 (length 962)
+kara8/kara8:OP310974.1_40 (length 142)
+kara8/kara8:OP310974.1_41 (length 220)
+kara8/kara8:OP310974.1_42 (length 83)
+kara8/kara8:OP310974.1_43 (length 303)
+kara8/kara8:OP310974.1_44 (length 184)
+kara8/kara8:OP310974.1_45 (length 201)
+kara8/kara8:OP310974.1_46 (length 299)
+kara8/kara8:OP310974.1_47 (length 206)
+kara8/kara8:OP310974.1_48 (length 519)
+kara8/kara8:OP310974.1_49 (length 136)
+kara8/kara8:OP310974.1_50 (length 1035)
+kara8/kara8:OP310974.1_51 (length 184)
+kara8/kara8:OP310974.1_52 (length 338)
+kara8/kara8:OP310974.1_53 (length 63)
+kara8/kara8:OP310974.1_54 (length 305)
+kara8/kara8:OP310974.1_55 (length 68)
+kara8/kara8:OP310974.1_56 (length 76)
+kara8/kara8:OP310974.1_57 (length 72)
+kara8/kara8:OP310974.1_58 (length 72)
+kara8/kara8:OP310974.1_59 (length 76)
+kara8/kara8:OP310974.1_60 (length 333)
+kara8/kara8:OP310974.1_61 (length 297)
+kara8/kara8:OP310974.1_62 (length 395)
+kara8/kara8:OP310974.1_63 (length 140)
+kara8/kara8:OP310974.1_64 (length 261)
+kara8/kara8:OP310974.1_65 (length 447)
+kara8/kara8:OP310974.1_66 (length 136)
+kara8/kara8:OP310974.1_67 (length 358)
+kara8/kara8:OP310974.1_68 (length 61)
+kara8/kara8:OP310974.1_69 (length 579)
+kara8/kara8:OP310974.1_70 (length 189)
+kara8/kara8:OP310974.1_71 (length 204)
+kara8/kara8:OP310974.1_72 (length 229)
+kara8/kara8:OP310974.1_73 (length 79)
+kara8/kara8:OP310974.1_74 (length 103)
+kara8/kara8:OP310974.1_75 (length 73)
+kara8/kara8:OP310974.1_76 (length 74)
+kara8/kara8:OP310974.1_77 (length 109)
+kara8/kara8:OP310974.1_78 (length 214)
+kara8/kara8:OP310974.1_79 (length 70)
+kara8/kara8:OP310974.1_80 (length 66)
+kara8/kara8:OP310974.1_81 (length 71)
+kara8/kara8:OP310974.1_82 (length 66)
+kara8/kara8:OP310974.1_83 (length 83)
+kara8/kara8:OP310974.1_84 (length 70)
+kara8/kara8:OP310974.1_85 (length 76)
+kara8/kara8:OP310974.1_86 (length 62)
+kara8/kara8:OP310974.1_87 (length 228)
+kara8/kara8:OP310974.1_88 (length 100)
+kara8/kara8:OP310974.1_89 (length 48)
+kara8/kara8:OP310974.1_90 (length 460)
+kara8/kara8:OP310974.1_91 (length 127)
+
+DiscRep_ALL:DISC_INCONSISTENT_MOLINFO_TECH::Molinfo Technique Report (some missing, all same)
+DiscRep_SUB:DISC_INCONSISTENT_MOLINFO_TECH::technique (all missing)
+DiscRep_SUB:DISC_INCONSISTENT_MOLINFO_TECH::1 Molinfos are missing field technique
+kara8/kara8:OP310974.1 (length 66420)
+

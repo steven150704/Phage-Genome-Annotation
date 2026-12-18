@@ -1,0 +1,25 @@
+# macOS / editor junk
+.DS_Store
+~$*.xlsx
+~$*.xls
+~$*.csv
+__pycache__/
+*.pyc
+.vscode/
+.venv/
+
+# too large for GitHub (370 MB, over the 100 MB limit); see Published_Genome_Analysis/Prokka/Phrogs/README.md
+Published_Genome_Analysis/Prokka/Phrogs/all_PHROGS.hmm.gz
+
+# screenshot shows username and cluster node name
+Published_Genome_Analysis/Abricate/Screenshots/
+
+# raw sequencing data and Nextflow scratch space (for the assembly work)
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sra
+.nextflow/
+.nextflow.log*
+work/
