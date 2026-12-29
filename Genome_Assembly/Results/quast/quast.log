@@ -1,0 +1,116 @@
+/home/stephens.na/.conda/envs/phage-assembly/bin/quast.py contigs.fasta -o quast --threads 4 -r /scratch/stephens.na/final_project/FASTA_Sequences/kara-mokiny_8.fasta
+
+Version: 5.3.0
+
+System information:
+  OS: Linux-5.14.0-611.5.1.el9_7.x86_64-x86_64-with-glibc2.34 (linux_64)
+  Python version: 3.9.0
+  CPUs number: 28
+
+Started: 2026-12-28 18:44:13
+
+Logging to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/quast.log
+
+CWD: /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a
+Main parameters: 
+  MODE: default, threads: 4, min contig length: 500, min alignment length: 65, min alignment IDY: 95.0, \
+  ambiguity: one, min local misassembly length: 200, min extensive misassembly length: 1000
+
+Reference:
+  /scratch/stephens.na/final_project/FASTA_Sequences/kara-mokiny_8.fasta ==> kara-mokiny_8
+
+Contigs:
+  Pre-processing...
+  contigs.fasta ==> contigs
+
+2026-12-28 18:44:15
+Running Basic statistics processor...
+  Reference genome:
+    kara-mokiny_8.fasta, length = 66420, num fragments = 1, GC % = 55.68
+  Contig files: 
+    contigs
+  Calculating N50 and L50...
+    contigs, N50 = 66420, L50 = 1, auN = 62860.4, Total length = 70438, GC % = 55.97, # N's per 100 kbp =  0.00
+  Drawing Nx plot...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/basic_stats/Nx_plot.pdf
+  Drawing NGx plot...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/basic_stats/NGx_plot.pdf
+  Drawing cumulative plot...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/basic_stats/cumulative_plot.pdf
+  Drawing GC content plot...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/basic_stats/GC_content_plot.pdf
+  Drawing contigs GC content plot...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/basic_stats/contigs_GC_content_plot.pdf
+  Drawing Coverage histogram (bin size: 1x)...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/basic_stats/coverage_histogram.pdf
+  Drawing contigs coverage histogram (bin size: 1x)...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/basic_stats/contigs_coverage_histogram.pdf
+Done.
+
+2026-12-28 18:44:18
+Running Contig analyzer...
+  contigs
+  Logging to files /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/contigs_reports/contigs_report_contigs.stdout and contigs_report_contigs.stderr...
+  Aligning contigs to the reference
+  /home/stephens.na/.conda/envs/phage-assembly/bin/minimap2 -c -x asm10 -B5 -O4,16 \
+  --no-long-join -r 200 -N 50 -s 65 -z 200 --mask-level 0.9 --min-occ 200 -g 2500 \
+  --score-N 2 --cs -t 4 quast/quast_corrected_input/kara-mokiny_8.fasta quast/quast_corrected_input/contigs.fasta \
+  > quast/contigs_reports/minimap_output/contigs.coords_tmp 2>> quast/contigs_reports/contigs_report_contigs.stderr
+  Analysis is finished.
+
+  Creating total report...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/contigs_reports/misassemblies_report.txt, misassemblies_report.tsv, and misassemblies_report.tex
+  Transposed version of total report...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/contigs_reports/transposed_report_misassemblies.txt, transposed_report_misassemblies.tsv, and transposed_report_misassemblies.tex
+  Creating total report...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/contigs_reports/unaligned_report.txt, unaligned_report.tsv, and unaligned_report.tex
+  Drawing misassemblies by types plot...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/contigs_reports/misassemblies_plot.pdf
+  Drawing misassemblies FRCurve plot...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/contigs_reports/misassemblies_frcurve_plot.pdf
+Done.
+
+2026-12-28 18:44:18
+Running NA-NGA calculation...
+  contigs, Largest alignment = 66420, NA50 = 66420, NGA50 = 66420, LA50 = 1, LGA50 = 1
+  Drawing cumulative plot...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/aligned_stats/cumulative_plot.pdf
+  Drawing NAx plot...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/aligned_stats/NAx_plot.pdf
+  Drawing NGAx plot...
+    saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/aligned_stats/NGAx_plot.pdf
+Done.
+
+2026-12-28 18:44:19
+Running Genome analyzer...
+  NOTICE: No file with genomic features were provided. Use the --features option if you want to specify it.
+
+  NOTICE: No file with operons were provided. Use the -O option if you want to specify it.
+  contigs
+  Analysis is finished.
+  Skipping drawing Genome fraction, % histogram... (less than 2 columns histogram makes no sense)
+Done.
+
+NOTICE: Genes are not predicted by default. Use --gene-finding or --glimmer option to enable it.
+
+2026-12-28 18:44:19
+Creating large visual summaries...
+This may take a while: press Ctrl-C to skip this step..
+  1 of 2: Creating PDF with all tables and plots...
+  2 of 2: Creating Icarus viewers...
+Done
+
+2026-12-28 18:44:20
+RESULTS:
+  Text versions of total report are saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/report.txt, report.tsv, and report.tex
+  Text versions of transposed total report are saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/transposed_report.txt, transposed_report.tsv, and transposed_report.tex
+  HTML version (interactive tables and plots) is saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/report.html
+  PDF version (tables and plots) is saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/report.pdf
+  Icarus (contig browser) is saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/icarus.html
+  Log is saved to /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/quast.log
+
+Finished: 2026-12-28 18:44:20
+Elapsed time: 0:00:07.605946
+NOTICEs: 3; WARNINGs: 0; non-fatal ERRORs: 0
+
+Thank you for using QUAST!

@@ -1,0 +1,14 @@
+reference chromosomes:
+	OP310974.1 (total length: 66420 bp, total length without N's: 66420 bp, maximal covered length: 66293 bp)
+
+total genome size: 66420
+
+gap min size: 50
+partial gene/operon min size: 100
+
+
+
+assembly                 | genome    | duplication | gaps      | genes     | partial   | operons   | partial   |
+                         | fraction  | ratio       | number    |           | genes     |           | operons   |
+========================================================================================================================
+contigs                  | 99.809    | 1.002       | 1         | -         | -         | -         | -         |

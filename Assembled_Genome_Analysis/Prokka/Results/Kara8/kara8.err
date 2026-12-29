@@ -1,0 +1,596 @@
+Discrepancy Report Results
+
+Summary
+FATAL: MISSING_PROTEIN_ID:93 proteins have invalid IDs.
+DISC_SOURCE_QUALS_ASNDISC:strain (all present, all unique)
+DISC_SOURCE_QUALS_ASNDISC:taxname (all present, all unique)
+DISC_FEATURE_COUNT:CDS: 93 present
+DISC_COUNT_NUCLEOTIDES:1 nucleotide Bioseqs are present
+FEATURE_LOCATION_CONFLICT:93 features have inconsistent gene locations.
+OVERLAPPING_CDS:4 coding regions overlap another coding region with a similar or identical name.
+FATAL: EC_NUMBER_ON_UNKNOWN_PROTEIN:55 protein features have an EC number and a protein name of 'unknown protein' or 'hypothetical protein'
+DISC_QUALITY_SCORES:Quality scores are missing on all sequences.
+ONCALLER_COMMENT_PRESENT:1 comment descriptors were found (all same)
+SHORT_PROT_SEQUENCES:2 protein sequences are shorter than 50 aa.
+MISSING_GENOMEASSEMBLY_COMMENTS:1 bioseqs are missing GenomeAssembly structured comments
+MOLTYPE_NOT_MRNA:1 molecule types are not set as mRNA.
+TECHNIQUE_NOT_TSA:1 technique are not set as TSA
+MISSING_STRUCTURED_COMMENT:1 sequences do not include structured comments.
+MISSING_PROJECT:94 sequences do not include project.
+DISC_INCONSISTENT_MOLINFO_TECH:Molinfo Technique Report (some missing, all same)
+SEQ_ID_PHRASES:Sequence Ids contain unacceptable phrases (cov_, length, node, paired, or trimmed)
+
+
+Detailed Report
+
+FATAL: DiscRep_ALL:MISSING_PROTEIN_ID::93 proteins have invalid IDs.
+kara8/kara8:NODE_1_length_66420_cov_8.334289_1 (length 97)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_2 (length 201)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_3 (length 184)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_4 (length 303)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_5 (length 83)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_6 (length 220)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_7 (length 142)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_8 (length 962)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_9 (length 504)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_10 (length 417)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_11 (length 221)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_12 (length 177)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_13 (length 287)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_14 (length 858)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_15 (length 142)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_16 (length 197)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_17 (length 179)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_18 (length 167)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_19 (length 143)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_20 (length 116)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_21 (length 107)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_22 (length 150)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_23 (length 504)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_24 (length 193)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_25 (length 183)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_26 (length 132)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_27 (length 155)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_28 (length 145)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_29 (length 382)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_30 (length 211)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_31 (length 477)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_32 (length 46)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_33 (length 68)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_34 (length 278)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_35 (length 765)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_36 (length 133)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_37 (length 107)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_38 (length 67)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_39 (length 103)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_40 (length 115)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_41 (length 310)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_42 (length 195)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_43 (length 145)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_44 (length 259)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_45 (length 132)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_46 (length 116)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_47 (length 72)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_48 (length 127)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_49 (length 460)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_50 (length 48)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_51 (length 100)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_52 (length 228)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_53 (length 62)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_54 (length 76)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_55 (length 70)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_56 (length 83)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_57 (length 66)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_58 (length 71)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_59 (length 66)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_60 (length 70)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_61 (length 214)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_62 (length 109)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_63 (length 74)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_64 (length 73)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_65 (length 103)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_66 (length 79)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_67 (length 229)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_68 (length 204)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_69 (length 189)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_70 (length 579)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_71 (length 61)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_72 (length 358)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_73 (length 136)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_74 (length 447)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_75 (length 261)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_76 (length 140)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_77 (length 395)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_78 (length 297)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_79 (length 333)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_80 (length 76)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_81 (length 72)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_82 (length 72)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_83 (length 76)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_84 (length 68)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_85 (length 305)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_86 (length 63)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_87 (length 338)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_88 (length 184)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_89 (length 1035)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_90 (length 136)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_91 (length 519)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_92 (length 206)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_93 (length 196)
+
+DiscRep_ALL:DISC_SOURCE_QUALS_ASNDISC::strain (all present, all unique)
+DiscRep_SUB:DISC_SOURCE_QUALS_ASNDISC::1 sources have unique values for strain
+DiscRep_ALL:DISC_SOURCE_QUALS_ASNDISC::taxname (all present, all unique)
+DiscRep_SUB:DISC_SOURCE_QUALS_ASNDISC::1 sources have unique values for taxname
+DiscRep_ALL:DISC_FEATURE_COUNT::CDS: 93 present
+DiscRep_ALL:DISC_COUNT_NUCLEOTIDES::1 nucleotide Bioseqs are present
+kara8/kara8:NODE_1_length_66420_cov_8.334289 (length 66420)
+
+DiscRep_ALL:FEATURE_LOCATION_CONFLICT::93 features have inconsistent gene locations.
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:109-402	AJNNMLGP_00001
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:459-1064	AJNNMLGP_00002
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	MazG-like pyrophosphatase	NODE_1_length_66420_cov_8.334289:1061-1615	AJNNMLGP_00003
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	ATP-dependent DNA ligase	NODE_1_length_66420_cov_8.334289:1670-2581	AJNNMLGP_00004
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:2861-3112	AJNNMLGP_00005
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	endolysin	NODE_1_length_66420_cov_8.334289:c3798-3136	AJNNMLGP_00006
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail fiber protein	NODE_1_length_66420_cov_8.334289:c4226-3798	AJNNMLGP_00007
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail protein	NODE_1_length_66420_cov_8.334289:c7116-4228	AJNNMLGP_00008
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c8635-7121	AJNNMLGP_00009
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	baseplate protein	NODE_1_length_66420_cov_8.334289:c9885-8632	AJNNMLGP_00010
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c10607-9942	AJNNMLGP_00011
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c11196-10663	AJNNMLGP_00012
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	virion structural protein	NODE_1_length_66420_cov_8.334289:c12059-11196	AJNNMLGP_00013
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	lytic tail protein	NODE_1_length_66420_cov_8.334289:c14635-12059	AJNNMLGP_00014
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c15067-14639	AJNNMLGP_00015
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail fiber protein	NODE_1_length_66420_cov_8.334289:c15670-15077	AJNNMLGP_00016
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail fiber protein	NODE_1_length_66420_cov_8.334289:c16218-15679	AJNNMLGP_00017
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail fiber protein	NODE_1_length_66420_cov_8.334289:c16721-16218	AJNNMLGP_00018
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c17162-16731	AJNNMLGP_00019
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	baseplate protein	NODE_1_length_66420_cov_8.334289:c17514-17164	AJNNMLGP_00020
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	virion structural protein	NODE_1_length_66420_cov_8.334289:c17834-17511	AJNNMLGP_00021
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail fiber protein	NODE_1_length_66420_cov_8.334289:c18286-17834	AJNNMLGP_00022
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	virion structural protein	NODE_1_length_66420_cov_8.334289:c19859-18345	AJNNMLGP_00023
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail protein	NODE_1_length_66420_cov_8.334289:c20456-19875	AJNNMLGP_00024
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c21004-20453	AJNNMLGP_00025
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	head protein	NODE_1_length_66420_cov_8.334289:c21410-21012	AJNNMLGP_00026
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	virion structural protein	NODE_1_length_66420_cov_8.334289:c21874-21407	AJNNMLGP_00027
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c22326-21889	AJNNMLGP_00028
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	major head protein	NODE_1_length_66420_cov_8.334289:c23576-22428	AJNNMLGP_00029
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	virion structural protein	NODE_1_length_66420_cov_8.334289:c24221-23586	AJNNMLGP_00030
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	head maturation protease	NODE_1_length_66420_cov_8.334289:c25658-24225	AJNNMLGP_00031
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c26312-26172	AJNNMLGP_00032
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c26515-26309	AJNNMLGP_00033
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	head morphogenesis	NODE_1_length_66420_cov_8.334289:c27370-26534	AJNNMLGP_00034
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	minor head protein	NODE_1_length_66420_cov_8.334289:c29667-27370	AJNNMLGP_00035
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:29848-30249	AJNNMLGP_00036
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:30281-30604	AJNNMLGP_00037
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:30601-30804	AJNNMLGP_00038
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:30810-31121	AJNNMLGP_00039
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:31370-31717	AJNNMLGP_00040
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:31821-32753	AJNNMLGP_00041
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:32855-33442	AJNNMLGP_00042
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:33459-33896	AJNNMLGP_00043
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:33982-34761	AJNNMLGP_00044
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:34764-35162	AJNNMLGP_00045
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:35206-35556	AJNNMLGP_00046
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:35556-35774	AJNNMLGP_00047
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:35771-36154	AJNNMLGP_00048
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c37573-36191	AJNNMLGP_00049
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:37749-37895	AJNNMLGP_00050
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:37907-38209	AJNNMLGP_00051
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail length tape measure protein	NODE_1_length_66420_cov_8.334289:38264-38950	AJNNMLGP_00052
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:38953-39141	AJNNMLGP_00053
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:39222-39452	AJNNMLGP_00054
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:39496-39708	AJNNMLGP_00055
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:39822-40073	AJNNMLGP_00056
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:40070-40270	AJNNMLGP_00057
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:40267-40482	AJNNMLGP_00058
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:40479-40679	AJNNMLGP_00059
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:40676-40888	AJNNMLGP_00060
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:40920-41564	AJNNMLGP_00061
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:41565-41894	AJNNMLGP_00062
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:41956-42180	AJNNMLGP_00063
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:42236-42457	AJNNMLGP_00064
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:42510-42821	AJNNMLGP_00065
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:42829-43068	AJNNMLGP_00066
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:43073-43762	AJNNMLGP_00067
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:43952-44566	AJNNMLGP_00068
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c45301-44732	AJNNMLGP_00069
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA primase	NODE_1_length_66420_cov_8.334289:c48003-46264	AJNNMLGP_00070
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c48336-48151	AJNNMLGP_00071
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA primase	NODE_1_length_66420_cov_8.334289:c49418-48342	AJNNMLGP_00072
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c49825-49415	AJNNMLGP_00073
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c51231-49888	AJNNMLGP_00074
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c52027-51242	AJNNMLGP_00075
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:52196-52618	AJNNMLGP_00076
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	Dda-like helicase	NODE_1_length_66420_cov_8.334289:52605-53792	AJNNMLGP_00077
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:53953-54846	AJNNMLGP_00078
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:54951-55952	AJNNMLGP_00079
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:56040-56270	AJNNMLGP_00080
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:56270-56488	AJNNMLGP_00081
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	tail assembly chaperone	NODE_1_length_66420_cov_8.334289:56472-56690	AJNNMLGP_00082
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:56723-56953	AJNNMLGP_00083
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:56961-57167	AJNNMLGP_00084
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	thymidylate synthase	NODE_1_length_66420_cov_8.334289:57167-58084	AJNNMLGP_00085
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:58086-58277	AJNNMLGP_00086
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	polynucleotide kinase/phosphorylase	NODE_1_length_66420_cov_8.334289:58280-59296	AJNNMLGP_00087
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA polymerase exonuclease subunit	NODE_1_length_66420_cov_8.334289:59372-59926	AJNNMLGP_00088
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA polymerase	NODE_1_length_66420_cov_8.334289:59926-63033	AJNNMLGP_00089
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA helicase	NODE_1_length_66420_cov_8.334289:63026-63436	AJNNMLGP_00090
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	DNA helicase	NODE_1_length_66420_cov_8.334289:63433-64992	AJNNMLGP_00091
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:65087-65707	AJNNMLGP_00092
+
+DiscRep_SUB:FEATURE_LOCATION_CONFLICT::Coding region xref gene does not exist
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c66311-65721	AJNNMLGP_00093
+
+DiscRep_ALL:OVERLAPPING_CDS::4 coding regions overlap another coding region with a similar or identical name.
+DiscRep_SUB:OVERLAPPING_CDS::4 coding regions overlap another coding region with a similar or identical name that do not have the appropriate note text
+kara8/kara8:CDS	tail fiber protein	NODE_1_length_66420_cov_8.334289:c16218-15679	AJNNMLGP_00017
+kara8/kara8:CDS	tail fiber protein	NODE_1_length_66420_cov_8.334289:c16721-16218	AJNNMLGP_00018
+kara8/kara8:CDS	DNA helicase	NODE_1_length_66420_cov_8.334289:63026-63436	AJNNMLGP_00090
+kara8/kara8:CDS	DNA helicase	NODE_1_length_66420_cov_8.334289:63433-64992	AJNNMLGP_00091
+
+FATAL: DiscRep_ALL:EC_NUMBER_ON_UNKNOWN_PROTEIN::55 proteires have an EC nan EC number and a protein name of 'unknown protein' or 'hypothetical protein'
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:109-402	AJNNMLGP_00001
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:459-1064	AJNNMLGP_00002
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:2861-3112	AJNNMLGP_00005
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c8635-7121	AJNNMLGP_00009
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c11196-10663	AJNNMLGP_00012
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c15067-14639	AJNNMLGP_00015
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c17162-16731	AJNNMLGP_00019
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c21004-20453	AJNNMLGP_00025
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c22326-21889	AJNNMLGP_00028
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c26312-26172	AJNNMLGP_00032
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c26515-26309	AJNNMLGP_00033
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:29848-30249	AJNNMLGP_00036
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:30281-30604	AJNNMLGP_00037
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:30601-30804	AJNNMLGP_00038
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:30810-31121	AJNNMLGP_00039
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:31370-31717	AJNNMLGP_00040
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:31821-32753	AJNNMLGP_00041
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:32855-33442	AJNNMLGP_00042
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:33459-33896	AJNNMLGP_00043
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:33982-34761	AJNNMLGP_00044
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:34764-35162	AJNNMLGP_00045
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:35206-35556	AJNNMLGP_00046
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:35556-35774	AJNNMLGP_00047
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:35771-36154	AJNNMLGP_00048
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:37749-37895	AJNNMLGP_00050
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:37907-38209	AJNNMLGP_00051
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:38953-39141	AJNNMLGP_00053
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:39222-39452	AJNNMLGP_00054
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:39822-40073	AJNNMLGP_00056
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:40070-40270	AJNNMLGP_00057
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:40267-40482	AJNNMLGP_00058
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:40479-40679	AJNNMLGP_00059
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:40676-40888	AJNNMLGP_00060
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:40920-41564	AJNNMLGP_00061
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:41565-41894	AJNNMLGP_00062
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:41956-42180	AJNNMLGP_00063
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:42236-42457	AJNNMLGP_00064
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:42510-42821	AJNNMLGP_00065
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:42829-43068	AJNNMLGP_00066
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:43073-43762	AJNNMLGP_00067
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:43952-44566	AJNNMLGP_00068
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c45301-44732	AJNNMLGP_00069
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c48336-48151	AJNNMLGP_00071
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c49825-49415	AJNNMLGP_00073
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c51231-49888	AJNNMLGP_00074
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:c52027-51242	AJNNMLGP_00075
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:52196-52618	AJNNMLGP_00076
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:53953-54846	AJNNMLGP_00078
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:54951-55952	AJNNMLGP_00079
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:56040-56270	AJNNMLGP_00080
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:56270-56488	AJNNMLGP_00081
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:56723-56953	AJNNMLGP_00083
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:56961-57167	AJNNMLGP_00084
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:58086-58277	AJNNMLGP_00086
+kara8/kara8:CDS	hypothetical protein	NODE_1_length_66420_cov_8.334289:65087-65707	AJNNMLGP_00092
+
+DiscRep_ALL:DISC_QUALITY_SCORES::Quality scores are missing on all sequences.
+
+DiscRep_ALL:ONCALLER_COMMENT_PRESENT::1 comment descriptors were found (all same)
+kara8/kara8:NODE_1_length_66420_cov_8.334289:Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka
+
+DiscRep_ALL:SHORT_PROT_SEQUENCES::2 protein sequences are shorter than 50 aa.
+kara8/kara8:NODE_1_length_66420_cov_8.334289_32 (length 46)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_50 (length 48)
+
+DiscRep_ALL:MISSING_GENOMEASSEMBLY_COMMENTS::1 bioseqs are missing GenomeAssembly structured comments
+kara8/kara8:NODE_1_length_66420_cov_8.334289 (length 66420)
+
+DiscRep_ALL:MOLTYPE_NOT_MRNA::1 molecule types are not set as mRNA.
+kara8/kara8:NODE_1_length_66420_cov_8.334289 (length 66420)
+
+DiscRep_ALL:TECHNIQUE_NOT_TSA::1 technique are not set as TSA
+kara8/kara8:NODE_1_length_66420_cov_8.334289 (length 66420)
+
+DiscRep_ALL:MISSING_STRUCTURED_COMMENT::1 sequences do not include structured comments.
+kara8/kara8:NODE_1_length_66420_cov_8.334289 (length 66420)
+
+DiscRep_ALL:MISSING_PROJECT::94 sequences do not include project.
+kara8/kara8:NODE_1_length_66420_cov_8.334289 (length 66420)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_1 (length 97)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_2 (length 201)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_3 (length 184)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_4 (length 303)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_5 (length 83)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_6 (length 220)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_7 (length 142)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_8 (length 962)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_9 (length 504)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_10 (length 417)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_11 (length 221)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_12 (length 177)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_13 (length 287)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_14 (length 858)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_15 (length 142)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_16 (length 197)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_17 (length 179)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_18 (length 167)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_19 (length 143)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_20 (length 116)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_21 (length 107)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_22 (length 150)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_23 (length 504)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_24 (length 193)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_25 (length 183)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_26 (length 132)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_27 (length 155)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_28 (length 145)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_29 (length 382)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_30 (length 211)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_31 (length 477)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_32 (length 46)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_33 (length 68)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_34 (length 278)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_35 (length 765)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_36 (length 133)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_37 (length 107)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_38 (length 67)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_39 (length 103)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_40 (length 115)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_41 (length 310)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_42 (length 195)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_43 (length 145)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_44 (length 259)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_45 (length 132)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_46 (length 116)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_47 (length 72)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_48 (length 127)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_49 (length 460)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_50 (length 48)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_51 (length 100)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_52 (length 228)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_53 (length 62)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_54 (length 76)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_55 (length 70)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_56 (length 83)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_57 (length 66)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_58 (length 71)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_59 (length 66)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_60 (length 70)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_61 (length 214)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_62 (length 109)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_63 (length 74)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_64 (length 73)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_65 (length 103)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_66 (length 79)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_67 (length 229)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_68 (length 204)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_69 (length 189)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_70 (length 579)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_71 (length 61)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_72 (length 358)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_73 (length 136)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_74 (length 447)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_75 (length 261)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_76 (length 140)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_77 (length 395)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_78 (length 297)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_79 (length 333)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_80 (length 76)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_81 (length 72)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_82 (length 72)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_83 (length 76)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_84 (length 68)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_85 (length 305)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_86 (length 63)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_87 (length 338)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_88 (length 184)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_89 (length 1035)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_90 (length 136)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_91 (length 519)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_92 (length 206)
+kara8/kara8:NODE_1_length_66420_cov_8.334289_93 (length 196)
+
+DiscRep_ALL:DISC_INCONSISTENT_MOLINFO_TECH::Molinfo Technique Report (some missing, all same)
+DiscRep_SUB:DISC_INCONSISTENT_MOLINFO_TECH::technique (all missing)
+DiscRep_SUB:DISC_INCONSISTENT_MOLINFO_TECH::1 Molinfos are missing field technique
+kara8/kara8:NODE_1_length_66420_cov_8.334289 (length 66420)
+
+DiscRep_ALL:SEQ_ID_PHRASES::Sequence Ids contain unacceptable phrases (cov_, length, node, paired, or trimmed)
+

@@ -1,0 +1,5 @@
+[18:44:56] Looking for databases in: /home/stephens.na/.conda/envs/prokka/db
+[18:44:56] * Kingdoms: Archaea Bacteria Mitochondria Viruses
+[18:44:56] * Genera: Enterococcus Escherichia Staphylococcus
+[18:44:56] * HMMs: all_PHROGS HAMAP
+[18:44:57] * CMs: Archaea Bacteria Viruses

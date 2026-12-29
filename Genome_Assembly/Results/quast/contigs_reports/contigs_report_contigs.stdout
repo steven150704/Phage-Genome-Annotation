@@ -1,0 +1,57 @@
+Aligning contigs to reference...
+	Aligning contigs to the reference
+Filtering alignments...
+Parsing coords...
+Loading reference...
+	Loaded [OP310974.1]
+	Total Regions: 1
+	Total Region Length: 66420
+Analyzing contigs...
+CONTIG: NODE_1_length_66420_cov_8.334289 (66420bp)
+Best alignment score: 35748.0 (LEN: 35748, IDY: 100.00), Total number of alignments: 2
+			Looking for the best set of alignments (out of 2 total alignments)
+			The best set is below. Score: 66420.0, number of alignments: 2, unaligned bases: 0
+		This contig is misassembled.
+			Excluding internal overlap of size 127 between Alignment 1 and 2: 35622 66420 | 66420 35622 | 30799 30799 --> 35622 66293 | 66420 35749 | 30672 30672
+			Real Alignment 1: 1 35748 | 35748 1 | 35748 35748 | 100.0 | OP310974.1 NODE_1_length_66420_cov_8.334289
+			  Indel (> 5bp) between these two alignments: deletion of length 127; 0 mismatches (number of Ns: 0) [linear representation of circular genome]
+			Real Alignment 2: 35622 66293 | 66420 35749 | 30672 30672 | 100.0 | OP310974.1 NODE_1_length_66420_cov_8.334289
+
+CONTIG: NODE_2_length_4018_cov_0.637111 (4018bp)
+		This contig is unaligned. (4018 bp)
+		Unaligned bases: 4018 (number of Ns: 0)
+
+Analyzing coverage...
+Writing SNPs into /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/contigs_reports/minimap_output/contigs.used_snps
+
+Analysis is finished!
+Founded SNPs were written into /scratch/stephens.na/final_project/work/5a/e2dfca0d7cfe2809e2d8b1eda8a18a/quast/contigs_reports/minimap_output/contigs.used_snps
+
+Results:
+	Local Misassemblies: 0
+	Misassemblies: 0
+		Relocations: 0
+		Translocations: 0
+		Inversions: 0
+	Scaffold gap extensive misassemblies: 0
+	Scaffold gap local misassemblies: 0
+	Misassembled Contigs: 0
+	Misassembled Contig Bases: 0
+	Misassemblies Inter-Contig Overlap ("Extra" Aligned Bases): 0
+Unaligned Contigs: 1 + 0 part
+Half Unaligned Contigs with Misassemblies: 0
+Unaligned Bases in Fully and Partially Unaligned Contigs: 4018
+
+Ambiguously Mapped Contigs: 0
+Total Bases in Ambiguously Mapped Contigs: 0
+"Extra" Aligned Bases in Ambiguously Mapped Contigs: 0
+Note that --allow-ambiguity option was set to "one" and only first alignment per each of these contigs was used (there is no "extra" aligned bases).
+
+	Covered Bases in Reference: 66293
+	Raw Aligned Bases in Assembly: 66420
+	Total Aligned Bases in Assembly (with "Extras"): 66420
+
+	SNPs: 0
+	Insertions: 0
+	Deletions: 127
+

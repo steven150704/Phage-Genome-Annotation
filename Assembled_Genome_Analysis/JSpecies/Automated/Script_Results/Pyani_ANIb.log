@@ -1,0 +1,45 @@
+[INFO] [pyani.scripts.average_nucleotide_identity]: Using scheduler method: multiprocessing
+[INFO] [pyani.scripts.average_nucleotide_identity]: Using ANI method: ANIb
+[INFO] [pyani.scripts.average_nucleotide_identity]: Identifying FASTA files in genomes
+[INFO] [pyani.scripts.average_nucleotide_identity]: Input files:
+	genomes/kara8.fasta
+	genomes/kara8_published.fasta
+	genomes/pasa16.fasta
+[INFO] [pyani.scripts.average_nucleotide_identity]: Processing input sequence lengths
+[INFO] [pyani.scripts.average_nucleotide_identity]: Sequence lengths:
+	kara8: 66420
+	kara8_published: 66420
+	pasa16: 66127
+[INFO] [pyani.scripts.average_nucleotide_identity]: Carrying out ANIb analysis
+[INFO] [pyani.scripts.average_nucleotide_identity]: Running ANIb
+[INFO] [pyani.scripts.average_nucleotide_identity]: Writing BLAST output to Pyani_ANIb/blastn_output
+[INFO] [pyani.scripts.average_nucleotide_identity]: Fragmenting input files, and writing to Pyani_ANIb
+[INFO] [pyani.scripts.average_nucleotide_identity]: Writing cache of fragment lengths to Pyani_ANIb/blastn_output/fraglengths.json
+[INFO] [pyani.scripts.average_nucleotide_identity]: Creating job dependency graph
+[INFO] [pyani.scripts.average_nucleotide_identity]: Running dependency graph with multiprocessing
+[INFO] [pyani.scripts.average_nucleotide_identity]: Command pool now running:
+[INFO] [pyani.scripts.average_nucleotide_identity]: makeblastdb -dbtype nucl -in genomes/pasa16.fasta -title pasa16 -out Pyani_ANIb/blastn_output/pasa16.fasta
+[INFO] [pyani.scripts.average_nucleotide_identity]: makeblastdb -dbtype nucl -in genomes/kara8.fasta -title kara8 -out Pyani_ANIb/blastn_output/kara8.fasta
+[INFO] [pyani.scripts.average_nucleotide_identity]: makeblastdb -dbtype nucl -in genomes/kara8_published.fasta -title kara8_published -out Pyani_ANIb/blastn_output/kara8_published.fasta
+[INFO] [pyani.scripts.average_nucleotide_identity]: Command pool done.
+[INFO] [pyani.scripts.average_nucleotide_identity]: Command pool now running:
+[INFO] [pyani.scripts.average_nucleotide_identity]: blastn -out Pyani_ANIb/blastn_output/kara8_published_vs_kara8.blast_tab -query Pyani_ANIb/blastn_output/kara8_published-fragments.fasta -db Pyani_ANIb/blastn_output/kara8.fasta -xdrop_gap_final 150 -dust no -evalue 1e-15 -max_target_seqs 1 -outfmt '6 qseqid sseqid length mismatch pident nident qlen slen qstart qend sstart send positive ppos gaps' -task blastn
+[INFO] [pyani.scripts.average_nucleotide_identity]: blastn -out Pyani_ANIb/blastn_output/pasa16_vs_kara8_published.blast_tab -query Pyani_ANIb/blastn_output/pasa16-fragments.fasta -db Pyani_ANIb/blastn_output/kara8_published.fasta -xdrop_gap_final 150 -dust no -evalue 1e-15 -max_target_seqs 1 -outfmt '6 qseqid sseqid length mismatch pident nident qlen slen qstart qend sstart send positive ppos gaps' -task blastn
+[INFO] [pyani.scripts.average_nucleotide_identity]: blastn -out Pyani_ANIb/blastn_output/kara8_vs_pasa16.blast_tab -query Pyani_ANIb/blastn_output/kara8-fragments.fasta -db Pyani_ANIb/blastn_output/pasa16.fasta -xdrop_gap_final 150 -dust no -evalue 1e-15 -max_target_seqs 1 -outfmt '6 qseqid sseqid length mismatch pident nident qlen slen qstart qend sstart send positive ppos gaps' -task blastn
+[INFO] [pyani.scripts.average_nucleotide_identity]: blastn -out Pyani_ANIb/blastn_output/kara8_vs_kara8_published.blast_tab -query Pyani_ANIb/blastn_output/kara8-fragments.fasta -db Pyani_ANIb/blastn_output/kara8_published.fasta -xdrop_gap_final 150 -dust no -evalue 1e-15 -max_target_seqs 1 -outfmt '6 qseqid sseqid length mismatch pident nident qlen slen qstart qend sstart send positive ppos gaps' -task blastn
+[INFO] [pyani.scripts.average_nucleotide_identity]: blastn -out Pyani_ANIb/blastn_output/kara8_published_vs_pasa16.blast_tab -query Pyani_ANIb/blastn_output/kara8_published-fragments.fasta -db Pyani_ANIb/blastn_output/pasa16.fasta -xdrop_gap_final 150 -dust no -evalue 1e-15 -max_target_seqs 1 -outfmt '6 qseqid sseqid length mismatch pident nident qlen slen qstart qend sstart send positive ppos gaps' -task blastn
+[INFO] [pyani.scripts.average_nucleotide_identity]: blastn -out Pyani_ANIb/blastn_output/pasa16_vs_kara8.blast_tab -query Pyani_ANIb/blastn_output/pasa16-fragments.fasta -db Pyani_ANIb/blastn_output/kara8.fasta -xdrop_gap_final 150 -dust no -evalue 1e-15 -max_target_seqs 1 -outfmt '6 qseqid sseqid length mismatch pident nident qlen slen qstart qend sstart send positive ppos gaps' -task blastn
+[INFO] [pyani.scripts.average_nucleotide_identity]: Command pool done.
+[INFO] [pyani.scripts.average_nucleotide_identity]: All multiprocessing jobs complete.
+[INFO] [pyani.scripts.average_nucleotide_identity]: Processing pairwise ANIb BLAST output.
+[INFO] [pyani.scripts.average_nucleotide_identity]: Compressing/deleting Pyani_ANIb/blastn_output
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	Compressing output from Pyani_ANIb/blastn_output to Pyani_ANIb/blastn_output.tar.gz
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	Removing output directory Pyani_ANIb/blastn_output
+[INFO] [pyani.scripts.average_nucleotide_identity]: Writing ANIb results to Pyani_ANIb
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	Pyani_ANIb/ANIb_alignment_lengths
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	Pyani_ANIb/ANIb_percentage_identity
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	Pyani_ANIb/ANIb_alignment_coverage
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	Pyani_ANIb/ANIb_similarity_errors
+[INFO] [pyani.scripts.average_nucleotide_identity]: 	Pyani_ANIb/ANIb_hadamard
+[INFO] [pyani.scripts.average_nucleotide_identity]: Done: Mon Dec 28 18:45:21 2026.
+[INFO] [pyani.scripts.average_nucleotide_identity]: Time taken: 6.69s

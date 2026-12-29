@@ -1,0 +1,136 @@
+[18:44:57] This is prokka 1.14.6
+[18:44:57] Written by Torsten Seemann <torsten.seemann@gmail.com>
+[18:44:57] Homepage is https://github.com/tseemann/prokka
+[18:44:57] Local time is Mon Dec 28 18:44:57 2026
+[18:44:57] You are stephens.na
+[18:44:57] Operating system is linux
+[18:44:57] You have BioPerl 1.7.8
+[18:44:57] System has 28 cores.
+[18:44:57] Will use maximum of 4 cores.
+[18:44:57] Annotating as >>> Bacteria <<<
+[18:44:57] Generating locus_tag from 'kara8.fasta' contents.
+[18:44:57] Setting --locustag AJNNMLGP from MD5 a37765090f431fbd7342e745cfb73bba
+[18:44:57] Creating new output folder: kara8
+[18:44:57] Running: mkdir -p kara8
+[18:44:57] Using filename prefix: kara8.XXX
+[18:44:57] Setting HMMER_NCPU=1
+[18:44:57] Writing log to: kara8/kara8.log
+[18:44:57] Command: /home/stephens.na/.conda/envs/prokka/bin/prokka --outdir kara8 --prefix kara8 --cpus 4 kara8.fasta
+[18:44:57] Appending to PATH: /home/stephens.na/.conda/envs/prokka/bin
+[18:44:57] Looking for 'aragorn' - found /home/stephens.na/.conda/envs/prokka/bin/aragorn
+[18:44:57] Determined aragorn version is 001002 from 'ARAGORN v1.2.41 Dean Laslett'
+[18:44:57] Looking for 'barrnap' - found /home/stephens.na/.conda/envs/prokka/bin/barrnap
+[18:44:57] Determined barrnap version is 001010 from 'barrnap 1.10.5'
+[18:44:57] Looking for 'blastp' - found /home/stephens.na/.conda/envs/prokka/bin/blastp
+[18:44:58] Determined blastp version is 002016 from 'blastp: 2.16.0+'
+[18:44:58] Looking for 'cmpress' - found /home/stephens.na/.conda/envs/prokka/bin/cmpress
+[18:44:58] Determined cmpress version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[18:44:58] Looking for 'cmscan' - found /home/stephens.na/.conda/envs/prokka/bin/cmscan
+[18:44:58] Determined cmscan version is 001001 from '# INFERNAL 1.1.5 (Sep 2023)'
+[18:44:58] Looking for 'egrep' - found /usr/bin/egrep
+[18:44:58] Looking for 'find' - found /usr/bin/find
+[18:44:58] Looking for 'grep' - found /usr/bin/grep
+[18:44:58] Looking for 'hmmpress' - found /home/stephens.na/.conda/envs/prokka/bin/hmmpress
+[18:44:59] Determined hmmpress version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[18:44:59] Looking for 'hmmscan' - found /home/stephens.na/.conda/envs/prokka/bin/hmmscan
+[18:44:59] Determined hmmscan version is 003004 from '# HMMER 3.4 (Aug 2023); http://hmmer.org/'
+[18:44:59] Looking for 'java' - found /home/stephens.na/.conda/envs/prokka/bin/java
+[18:44:59] Looking for 'makeblastdb' - found /home/stephens.na/.conda/envs/prokka/bin/makeblastdb
+[18:44:59] Determined makeblastdb version is 002016 from 'makeblastdb: 2.16.0+'
+[18:44:59] Looking for 'minced' - found /home/stephens.na/.conda/envs/prokka/bin/minced
+[18:44:59] Determined minced version is 004002 from 'minced 0.4.2'
+[18:44:59] Looking for 'parallel' - found /home/stephens.na/.conda/envs/prokka/bin/parallel
+[18:44:59] Determined parallel version is 20260922 from 'GNU parallel 20260922'
+[18:44:59] Looking for 'prodigal' - found /home/stephens.na/.conda/envs/prokka/bin/prodigal
+[18:45:00] Determined prodigal version is 002006 from 'Prodigal V2.6.3: February, 2016'
+[18:45:00] Looking for 'prokka-genbank_to_fasta_db' - found /home/stephens.na/.conda/envs/prokka/bin/prokka-genbank_to_fasta_db
+[18:45:00] Looking for 'sed' - found /usr/bin/sed
+[18:45:00] Looking for 'tbl2asn' - found /home/stephens.na/.conda/envs/prokka/bin/tbl2asn
+[18:45:00] Determined tbl2asn version is 025007 from 'tbl2asn 25.7   arguments:'
+[18:45:00] Using genetic code table 11.
+[18:45:00] Loading and checking input file: kara8.fasta
+[18:45:00] Wrote 1 contigs totalling 66420 bp.
+[18:45:00] Predicting tRNAs and tmRNAs
+[18:45:00] Running: aragorn -l -gc11  -w kara8\/kara8\.fna
+[18:45:00] Found 0 tRNAs
+[18:45:00] Predicting Ribosomal RNAs
+[18:45:00] Running Barrnap with 4 threads
+[18:45:01] Found 0 rRNAs
+[18:45:01] Skipping ncRNA search, enable with --rfam if desired.
+[18:45:01] Total of 0 tRNA + rRNA features
+[18:45:01] Searching for CRISPR repeats
+[18:45:01] Found 0 CRISPRs
+[18:45:01] Predicting coding sequences
+[18:45:01] Contigs total 66420 bp, so using meta mode
+[18:45:01] Running: prodigal -i kara8\/kara8\.fna -c -m -g 11 -p meta -f sco -q
+[18:45:02] Found 93 CDS
+[18:45:02] Connecting features back to sequences
+[18:45:02] Not using genus-specific database. Try --usegenus to enable it.
+[18:45:02] Annotating CDS, please be patient.
+[18:45:02] Will use 4 CPUs for similarity searching.
+[18:45:02] There are still 93 unannotated CDS left (started with 93)
+[18:45:02] Will use blast to search against /home/stephens.na/.conda/envs/prokka/db/kingdom/Bacteria/IS with 4 CPUs
+[18:45:02] Running: cat kara8\/kara8\.IS\.tmp\.2096710\.faa | parallel --gnu --plain -j 4 --block 2595 --recstart '>' --pipe blastp -query - -db /home/stephens.na/.conda/envs/prokka/db/kingdom/Bacteria/IS -evalue 1e-30 -qcov_hsp_perc 90 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > kara8\/kara8\.IS\.tmp\.2096710\.blast 2> /dev/null
+[18:45:04] Deleting unwanted file: kara8/kara8.IS.tmp.2096710.faa
+[18:45:04] Deleting unwanted file: kara8/kara8.IS.tmp.2096710.blast
+[18:45:04] There are still 93 unannotated CDS left (started with 93)
+[18:45:04] Will use blast to search against /home/stephens.na/.conda/envs/prokka/db/kingdom/Bacteria/AMR with 4 CPUs
+[18:45:04] Running: cat kara8\/kara8\.AMR\.tmp\.2096710\.faa | parallel --gnu --plain -j 4 --block 2595 --recstart '>' --pipe blastp -query - -db /home/stephens.na/.conda/envs/prokka/db/kingdom/Bacteria/AMR -evalue 1e-300 -qcov_hsp_perc 90 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > kara8\/kara8\.AMR\.tmp\.2096710\.blast 2> /dev/null
+[18:45:05] Deleting unwanted file: kara8/kara8.AMR.tmp.2096710.faa
+[18:45:05] Deleting unwanted file: kara8/kara8.AMR.tmp.2096710.blast
+[18:45:05] There are still 93 unannotated CDS left (started with 93)
+[18:45:05] Will use blast to search against /home/stephens.na/.conda/envs/prokka/db/kingdom/Bacteria/sprot with 4 CPUs
+[18:45:05] Running: cat kara8\/kara8\.sprot\.tmp\.2096710\.faa | parallel --gnu --plain -j 4 --block 2595 --recstart '>' --pipe blastp -query - -db /home/stephens.na/.conda/envs/prokka/db/kingdom/Bacteria/sprot -evalue 1e-09 -qcov_hsp_perc 80 -num_threads 1 -num_descriptions 1 -num_alignments 1 -seg no > kara8\/kara8\.sprot\.tmp\.2096710\.blast 2> /dev/null
+[18:45:08] Modify product: Uncharacterized protein HI_1410 => putative protein
+[18:45:08] Cleaned 1 /product names
+[18:45:08] Deleting unwanted file: kara8/kara8.sprot.tmp.2096710.faa
+[18:45:08] Deleting unwanted file: kara8/kara8.sprot.tmp.2096710.blast
+[18:45:08] There are still 92 unannotated CDS left (started with 93)
+[18:45:08] Will use hmmer3 to search against /home/stephens.na/.conda/envs/prokka/db/hmm/all_PHROGS.hmm with 4 CPUs
+[18:45:08] Running: cat kara8\/kara8\.all_PHROGS\.hmm\.tmp\.2096710\.faa | parallel --gnu --plain -j 4 --block 2536 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/stephens.na/.conda/envs/prokka/db/hmm/all_PHROGS.hmm /dev/stdin > kara8\/kara8\.all_PHROGS\.hmm\.tmp\.2096710\.hmmer3 2> /dev/null
+[18:45:36] Deleting unwanted file: kara8/kara8.all_PHROGS.hmm.tmp.2096710.faa
+[18:45:36] Deleting unwanted file: kara8/kara8.all_PHROGS.hmm.tmp.2096710.hmmer3
+[18:45:36] There are still 3 unannotated CDS left (started with 93)
+[18:45:36] Will use hmmer3 to search against /home/stephens.na/.conda/envs/prokka/db/hmm/HAMAP.hmm with 4 CPUs
+[18:45:36] Running: cat kara8\/kara8\.HAMAP\.hmm\.tmp\.2096710\.faa | parallel --gnu --plain -j 4 --block 62 --recstart '>' --pipe hmmscan --noali --notextw --acc -E 1e-09 --cpu 1 /home/stephens.na/.conda/envs/prokka/db/hmm/HAMAP.hmm /dev/stdin > kara8\/kara8\.HAMAP\.hmm\.tmp\.2096710\.hmmer3 2> /dev/null
+[18:45:37] Deleting unwanted file: kara8/kara8.HAMAP.hmm.tmp.2096710.faa
+[18:45:37] Deleting unwanted file: kara8/kara8.HAMAP.hmm.tmp.2096710.hmmer3
+[18:45:37] Labelling remaining 3 proteins as 'hypothetical protein'
+[18:45:37] Possible /pseudo 'tail fiber protein' at NODE_1_length_66420_cov_8.334289 position 15679
+[18:45:37] Possible /pseudo 'tail fiber protein' at NODE_1_length_66420_cov_8.334289 position 16218
+[18:45:37] Possible /pseudo 'DNA helicase' at NODE_1_length_66420_cov_8.334289 position 63433
+[18:45:37] Found 0 unique /gene codes.
+[18:45:37] Fixed 0 colliding /gene names.
+[18:45:37] Adding /locus_tag identifiers
+[18:45:37] Assigned 93 locus_tags to CDS and RNA features.
+[18:45:37] Writing outputs to kara8/
+[18:45:37] Generating annotation statistics file
+[18:45:37] Generating Genbank and Sequin files
+[18:45:37] Running: tbl2asn -V b -a r10k -l paired-ends -M n -N 1 -y 'Annotated using prokka 1.14.6 from https://github.com/tseemann/prokka' -Z kara8\/kara8\.err -i kara8\/kara8\.fsa 2> /dev/null
+[18:45:37] Deleting unwanted file: kara8/errorsummary.val
+[18:45:37] Deleting unwanted file: kara8/kara8.dr
+[18:45:37] Deleting unwanted file: kara8/kara8.fixedproducts
+[18:45:37] Deleting unwanted file: kara8/kara8.ecn
+[18:45:37] Deleting unwanted file: kara8/kara8.val
+[18:45:37] Repairing broken .GBK output that tbl2asn produces...
+[18:45:37] Running: sed 's/COORDINATES: profile/COORDINATES:profile/' < kara8\/kara8\.gbf > kara8\/kara8\.gbk
+[18:45:37] Deleting unwanted file: kara8/kara8.gbf
+[18:45:37] Output files:
+[18:45:37] kara8/kara8.err
+[18:45:37] kara8/kara8.faa
+[18:45:37] kara8/kara8.ffn
+[18:45:37] kara8/kara8.fna
+[18:45:37] kara8/kara8.fsa
+[18:45:37] kara8/kara8.gbk
+[18:45:37] kara8/kara8.gff
+[18:45:37] kara8/kara8.log
+[18:45:37] kara8/kara8.sqn
+[18:45:37] kara8/kara8.tbl
+[18:45:37] kara8/kara8.tsv
+[18:45:37] kara8/kara8.txt
+[18:45:37] Annotation finished successfully.
+[18:45:37] Walltime used: 0.67 minutes
+[18:45:37] If you use this result please cite the Prokka paper:
+[18:45:37] Seemann T (2014) Prokka: rapid prokaryotic genome annotation. Bioinformatics. 30(14):2068-9.
+[18:45:37] Type 'prokka --citation' for more details.
+[18:45:37] Thank you, come again.

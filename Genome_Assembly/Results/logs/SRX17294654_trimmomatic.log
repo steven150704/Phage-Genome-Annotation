@@ -1,0 +1,11 @@
+TrimmomaticPE: Started with arguments:
+ -threads 4 -phred33 SRX17294654_1.fastq SRX17294654_2.fastq SRX17294654_1.trimmed.fastq SRX17294654_1.unpaired.fastq SRX17294654_2.trimmed.fastq SRX17294654_2.unpaired.fastq ILLUMINACLIP:/home/stephens.na/.conda/envs/phage-assembly/share/trimmomatic/adapters/NexteraPE-PE.fa:2:30:10 HEADCROP:15 SLIDINGWINDOW:4:15 MINLEN:100
+ILLUMINACLIP: Using adapter file from user-specified absolute path: /home/stephens.na/.conda/envs/phage-assembly/share/trimmomatic/adapters/NexteraPE-PE.fa
+Using PrefixPair: 'AGATGTGTATAAGAGACAG' and 'AGATGTGTATAAGAGACAG'
+Using Long Clipping Sequence: 'GTCTCGTGGGCTCGGAGATGTGTATAAGAGACAG'
+Using Long Clipping Sequence: 'TCGTCGGCAGCGTCAGATGTGTATAAGAGACAG'
+Using Long Clipping Sequence: 'CTGTCTCTTATACACATCTCCGAGCCCACGAGAC'
+Using Long Clipping Sequence: 'CTGTCTCTTATACACATCTGACGCTGCCGACGA'
+ILLUMINACLIP: Using 1 prefix pairs, 4 forward/reverse sequences, 0 forward only sequences, 0 reverse only sequences
+Input Read Pairs: 8130340 Both Surviving: 7510138 (92.37%) Forward Only Surviving: 225251 (2.77%) Reverse Only Surviving: 219458 (2.70%) Dropped: 175493 (2.16%)
+TrimmomaticPE: Completed successfully

@@ -1,0 +1,553 @@
+>Feature NODE_1_length_66420_cov_8.334289
+109	402	CDS
+			EC_number	phrog_2402
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2402
+			locus_tag	AJNNMLGP_00001
+			product	hypothetical protein
+459	1064	CDS
+			EC_number	phrog_1544
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_1544
+			locus_tag	AJNNMLGP_00002
+			product	hypothetical protein
+1061	1615	CDS
+			EC_number	phrog_1992
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_1992
+			locus_tag	AJNNMLGP_00003
+			product	MazG-like pyrophosphatase
+1670	2581	CDS
+			EC_number	phrog_114
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_114
+			locus_tag	AJNNMLGP_00004
+			product	ATP-dependent DNA ligase
+2861	3112	CDS
+			EC_number	phrog_5165
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5165
+			locus_tag	AJNNMLGP_00005
+			product	hypothetical protein
+3798	3136	CDS
+			EC_number	phrog_181
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_181
+			locus_tag	AJNNMLGP_00006
+			product	endolysin
+4226	3798	CDS
+			EC_number	phrog_1795
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_1795
+			locus_tag	AJNNMLGP_00007
+			product	tail fiber protein
+7116	4228	CDS
+			EC_number	phrog_4900
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4900
+			locus_tag	AJNNMLGP_00008
+			product	tail protein
+8635	7121	CDS
+			EC_number	phrog_4797
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4797
+			locus_tag	AJNNMLGP_00009
+			product	hypothetical protein
+9885	8632	CDS
+			EC_number	phrog_6
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_6
+			locus_tag	AJNNMLGP_00010
+			product	baseplate protein
+10607	9942	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	AJNNMLGP_00011
+			product	hypothetical protein
+11196	10663	CDS
+			EC_number	phrog_4774
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4774
+			locus_tag	AJNNMLGP_00012
+			product	hypothetical protein
+12059	11196	CDS
+			EC_number	phrog_196
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_196
+			locus_tag	AJNNMLGP_00013
+			product	virion structural protein
+14635	12059	CDS
+			EC_number	phrog_2013
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2013
+			locus_tag	AJNNMLGP_00014
+			product	lytic tail protein
+15067	14639	CDS
+			EC_number	phrog_4627
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4627
+			locus_tag	AJNNMLGP_00015
+			product	hypothetical protein
+15670	15077	CDS
+			EC_number	phrog_2580
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2580
+			locus_tag	AJNNMLGP_00016
+			product	tail fiber protein
+16218	15679	CDS
+			EC_number	phrog_2580
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2580
+			locus_tag	AJNNMLGP_00017
+			product	tail fiber protein
+16721	16218	CDS
+			EC_number	phrog_2420
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2420
+			locus_tag	AJNNMLGP_00018
+			product	tail fiber protein
+17162	16731	CDS
+			EC_number	phrog_5228
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5228
+			locus_tag	AJNNMLGP_00019
+			product	hypothetical protein
+17514	17164	CDS
+			EC_number	phrog_120
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_120
+			locus_tag	AJNNMLGP_00020
+			product	baseplate protein
+17834	17511	CDS
+			EC_number	phrog_349
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_349
+			locus_tag	AJNNMLGP_00021
+			product	virion structural protein
+18286	17834	CDS
+			EC_number	phrog_2420
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2420
+			locus_tag	AJNNMLGP_00022
+			product	tail fiber protein
+19859	18345	CDS
+			EC_number	phrog_205
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_205
+			locus_tag	AJNNMLGP_00023
+			product	virion structural protein
+20456	19875	CDS
+			EC_number	phrog_222
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_222
+			locus_tag	AJNNMLGP_00024
+			product	tail protein
+21004	20453	CDS
+			EC_number	phrog_4414
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4414
+			locus_tag	AJNNMLGP_00025
+			product	hypothetical protein
+21410	21012	CDS
+			EC_number	phrog_4475
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4475
+			locus_tag	AJNNMLGP_00026
+			product	head protein
+21874	21407	CDS
+			EC_number	phrog_302
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_302
+			locus_tag	AJNNMLGP_00027
+			product	virion structural protein
+22326	21889	CDS
+			EC_number	phrog_3714
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_3714
+			locus_tag	AJNNMLGP_00028
+			product	hypothetical protein
+23576	22428	CDS
+			EC_number	phrog_264
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_264
+			locus_tag	AJNNMLGP_00029
+			product	major head protein
+24221	23586	CDS
+			EC_number	phrog_3645
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_3645
+			locus_tag	AJNNMLGP_00030
+			product	virion structural protein
+25658	24225	CDS
+			EC_number	phrog_3778
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_3778
+			locus_tag	AJNNMLGP_00031
+			product	head maturation protease
+26312	26172	CDS
+			EC_number	phrog_5611
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5611
+			locus_tag	AJNNMLGP_00032
+			product	hypothetical protein
+26515	26309	CDS
+			EC_number	phrog_2423
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2423
+			locus_tag	AJNNMLGP_00033
+			product	hypothetical protein
+27370	26534	CDS
+			EC_number	phrog_324
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_324
+			locus_tag	AJNNMLGP_00034
+			product	head morphogenesis
+29667	27370	CDS
+			EC_number	phrog_4660
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4660
+			locus_tag	AJNNMLGP_00035
+			product	minor head protein
+29848	30249	CDS
+			EC_number	phrog_5124
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5124
+			locus_tag	AJNNMLGP_00036
+			product	hypothetical protein
+30281	30604	CDS
+			EC_number	phrog_5244
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5244
+			locus_tag	AJNNMLGP_00037
+			product	hypothetical protein
+30601	30804	CDS
+			EC_number	phrog_6668
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_6668
+			locus_tag	AJNNMLGP_00038
+			product	hypothetical protein
+30810	31121	CDS
+			EC_number	phrog_28487
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_28487
+			locus_tag	AJNNMLGP_00039
+			product	hypothetical protein
+31370	31717	CDS
+			EC_number	phrog_5213
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5213
+			locus_tag	AJNNMLGP_00040
+			product	hypothetical protein
+31821	32753	CDS
+			EC_number	phrog_4046
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4046
+			locus_tag	AJNNMLGP_00041
+			product	hypothetical protein
+32855	33442	CDS
+			EC_number	phrog_4784
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4784
+			locus_tag	AJNNMLGP_00042
+			product	hypothetical protein
+33459	33896	CDS
+			EC_number	phrog_5024
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5024
+			locus_tag	AJNNMLGP_00043
+			product	hypothetical protein
+33982	34761	CDS
+			EC_number	phrog_421
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_421
+			locus_tag	AJNNMLGP_00044
+			product	unknown function
+34764	35162	CDS
+			EC_number	phrog_4999
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4999
+			locus_tag	AJNNMLGP_00045
+			product	hypothetical protein
+35206	35556	CDS
+			EC_number	phrog_5465
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5465
+			locus_tag	AJNNMLGP_00046
+			product	hypothetical protein
+35556	35774	CDS
+			EC_number	phrog_5013
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5013
+			locus_tag	AJNNMLGP_00047
+			product	hypothetical protein
+35771	36154	CDS
+			EC_number	phrog_5237
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5237
+			locus_tag	AJNNMLGP_00048
+			product	hypothetical protein
+37573	36191	CDS
+			db_xref	COG:COG1783
+			inference	ab initio prediction:Prodigal:002006
+			inference	similar to AA sequence:UniProtKB:P44184
+			locus_tag	AJNNMLGP_00049
+			product	putative protein
+37749	37895	CDS
+			EC_number	phrog_7031
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_7031
+			locus_tag	AJNNMLGP_00050
+			product	hypothetical protein
+37907	38209	CDS
+			EC_number	phrog_5721
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5721
+			locus_tag	AJNNMLGP_00051
+			product	hypothetical protein
+38264	38950	CDS
+			EC_number	phrog_5834
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5834
+			locus_tag	AJNNMLGP_00052
+			product	tail length tape measure protein
+38953	39141	CDS
+			EC_number	phrog_5856
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5856
+			locus_tag	AJNNMLGP_00053
+			product	hypothetical protein
+39222	39452	CDS
+			EC_number	phrog_36638
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_36638
+			locus_tag	AJNNMLGP_00054
+			product	hypothetical protein
+39496	39708	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	AJNNMLGP_00055
+			product	hypothetical protein
+39822	40073	CDS
+			EC_number	phrog_5496
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5496
+			locus_tag	AJNNMLGP_00056
+			product	hypothetical protein
+40070	40270	CDS
+			EC_number	phrog_5037
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5037
+			locus_tag	AJNNMLGP_00057
+			product	hypothetical protein
+40267	40482	CDS
+			EC_number	phrog_4985
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4985
+			locus_tag	AJNNMLGP_00058
+			product	hypothetical protein
+40479	40679	CDS
+			EC_number	phrog_4686
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4686
+			locus_tag	AJNNMLGP_00059
+			product	hypothetical protein
+40676	40888	CDS
+			EC_number	phrog_2358
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2358
+			locus_tag	AJNNMLGP_00060
+			product	hypothetical protein
+40920	41564	CDS
+			EC_number	phrog_4796
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4796
+			locus_tag	AJNNMLGP_00061
+			product	hypothetical protein
+41565	41894	CDS
+			EC_number	phrog_5896
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5896
+			locus_tag	AJNNMLGP_00062
+			product	hypothetical protein
+41956	42180	CDS
+			EC_number	phrog_5267
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5267
+			locus_tag	AJNNMLGP_00063
+			product	hypothetical protein
+42236	42457	CDS
+			EC_number	phrog_3197
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_3197
+			locus_tag	AJNNMLGP_00064
+			product	hypothetical protein
+42510	42821	CDS
+			EC_number	phrog_5199
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5199
+			locus_tag	AJNNMLGP_00065
+			product	hypothetical protein
+42829	43068	CDS
+			EC_number	phrog_23682
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_23682
+			locus_tag	AJNNMLGP_00066
+			product	hypothetical protein
+43073	43762	CDS
+			EC_number	phrog_4986
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4986
+			locus_tag	AJNNMLGP_00067
+			product	hypothetical protein
+43952	44566	CDS
+			EC_number	phrog_4730
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4730
+			locus_tag	AJNNMLGP_00068
+			product	hypothetical protein
+45301	44732	CDS
+			EC_number	phrog_4783
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4783
+			locus_tag	AJNNMLGP_00069
+			product	hypothetical protein
+48003	46264	CDS
+			EC_number	phrog_4630
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4630
+			locus_tag	AJNNMLGP_00070
+			product	DNA primase
+48336	48151	CDS
+			EC_number	phrog_4990
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4990
+			locus_tag	AJNNMLGP_00071
+			product	hypothetical protein
+49418	48342	CDS
+			EC_number	phrog_4861
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4861
+			locus_tag	AJNNMLGP_00072
+			product	DNA primase
+49825	49415	CDS
+			EC_number	phrog_5040
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5040
+			locus_tag	AJNNMLGP_00073
+			product	hypothetical protein
+51231	49888	CDS
+			EC_number	phrog_5310
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5310
+			locus_tag	AJNNMLGP_00074
+			product	hypothetical protein
+52027	51242	CDS
+			EC_number	phrog_5096
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5096
+			locus_tag	AJNNMLGP_00075
+			product	hypothetical protein
+52196	52618	CDS
+			EC_number	phrog_5007
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5007
+			locus_tag	AJNNMLGP_00076
+			product	hypothetical protein
+52605	53792	CDS
+			EC_number	phrog_325
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_325
+			locus_tag	AJNNMLGP_00077
+			product	Dda-like helicase
+53953	54846	CDS
+			EC_number	phrog_4765
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4765
+			locus_tag	AJNNMLGP_00078
+			product	hypothetical protein
+54951	55952	CDS
+			EC_number	phrog_4828
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4828
+			locus_tag	AJNNMLGP_00079
+			product	hypothetical protein
+56040	56270	CDS
+			EC_number	phrog_3633
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_3633
+			locus_tag	AJNNMLGP_00080
+			product	hypothetical protein
+56270	56488	CDS
+			EC_number	phrog_5074
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5074
+			locus_tag	AJNNMLGP_00081
+			product	hypothetical protein
+56472	56690	CDS
+			EC_number	phrog_5103
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5103
+			locus_tag	AJNNMLGP_00082
+			product	tail assembly chaperone
+56723	56953	CDS
+			EC_number	phrog_4948
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4948
+			locus_tag	AJNNMLGP_00083
+			product	hypothetical protein
+56961	57167	CDS
+			EC_number	phrog_5109
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5109
+			locus_tag	AJNNMLGP_00084
+			product	hypothetical protein
+57167	58084	CDS
+			EC_number	phrog_85
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_85
+			locus_tag	AJNNMLGP_00085
+			product	thymidylate synthase
+58086	58277	CDS
+			EC_number	phrog_5379
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_5379
+			locus_tag	AJNNMLGP_00086
+			product	hypothetical protein
+58280	59296	CDS
+			EC_number	phrog_4889
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_4889
+			locus_tag	AJNNMLGP_00087
+			product	polynucleotide kinase/phosphorylase
+59372	59926	CDS
+			EC_number	phrog_192
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_192
+			locus_tag	AJNNMLGP_00088
+			product	DNA polymerase exonuclease subunit
+59926	63033	CDS
+			EC_number	phrog_405
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_405
+			locus_tag	AJNNMLGP_00089
+			product	DNA polymerase
+63026	63436	CDS
+			EC_number	phrog_2165
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2165
+			locus_tag	AJNNMLGP_00090
+			product	DNA helicase
+63433	64992	CDS
+			EC_number	phrog_62
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_62
+			locus_tag	AJNNMLGP_00091
+			product	DNA helicase
+65087	65707	CDS
+			EC_number	phrog_2378
+			inference	ab initio prediction:Prodigal:002006
+			inference	protein motif:all_PHROGS:phrog_2378
+			locus_tag	AJNNMLGP_00092
+			product	hypothetical protein
+66311	65721	CDS
+			inference	ab initio prediction:Prodigal:002006
+			locus_tag	AJNNMLGP_00093
+			product	hypothetical protein

@@ -1,0 +1,4 @@
+# packages in environment at /home/stephens.na/.conda/envs/pyani:
+#
+# Name                     Version          Build            Channel
+pyani                      0.2.13.1         pyhdc42f0e_0     bioconda

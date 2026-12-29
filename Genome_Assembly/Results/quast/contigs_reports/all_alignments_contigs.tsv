@@ -1,0 +1,6 @@
+S1	E1	S2	E2	Reference	Contig	IDY	Ambiguous	Best_group
+1	35748	35748	1	OP310974.1	NODE_1_length_66420_cov_8.334289	100.0		True
+indel: indel (> 5bp) [linear representation of circular genome]
+35622	66293	66420	35749	OP310974.1	NODE_1_length_66420_cov_8.334289	100.0		True
+CONTIG	NODE_1_length_66420_cov_8.334289	66420	correct
+CONTIG	NODE_2_length_4018_cov_0.637111	4018	unaligned

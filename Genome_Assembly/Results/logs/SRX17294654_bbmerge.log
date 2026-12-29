@@ -1,0 +1,24 @@
+java -Djava.library.path=/home/stephens.na/.conda/envs/phage-assembly/opt/bbmap-38.18/jni/ -ea -Xmx1000m -Xms1000m -cp /home/stephens.na/.conda/envs/phage-assembly/opt/bbmap-38.18/current/ jgi.BBMerge in=SRX17294654.norm.fastq out=SRX17294654.merged.fastq outu=SRX17294654.unmerged.fastq mininsert=125 minoverlap=20
+Executing jgi.BBMerge [in=SRX17294654.norm.fastq, out=SRX17294654.merged.fastq, outu=SRX17294654.unmerged.fastq, mininsert=125, minoverlap=20]
+Version 38.18
+
+Writing mergable reads merged.
+Started output threads.
+Total time: 1.397 seconds.
+
+Pairs:               	221615
+Joined:              	2496       	1.126%
+Ambiguous:           	219110   	98.870%
+No Solution:         	9       	0.004%
+Too Short:           	0       	0.000%
+
+Avg Insert:          	195.3
+Standard Deviation:  	34.2
+Mode:                	203
+
+Insert range:        	125 - 252
+90th percentile:     	240
+75th percentile:     	223
+50th percentile:     	199
+25th percentile:     	170
+10th percentile:     	146
