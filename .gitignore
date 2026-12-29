@@ -23,3 +23,7 @@ Published_Genome_Analysis/Abricate/Screenshots/
 .nextflow/
 .nextflow.log*
 work/
+
+# Slurm and Nextflow logs from the cluster
+nf_full_*.log
+slurm-*.out
