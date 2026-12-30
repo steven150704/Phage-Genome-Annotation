@@ -2,7 +2,7 @@
 
 A reproduction of the annotation of *Pseudomonas aeruginosa* phage **Kara-mokiny 8** (GenBank OP310974.1, 66,420 bp) from Vaitekenas et al. (2022). The paper's values for GC content, CDS, hypothetical proteins, tRNAs, resistance and virulence genes, closest relative and ANI are compared with what I get from the same tools.
 
-This began as a group project for BINF6310 (Introduction to Bioinformatics, Northeastern University). This repository is my own rerun of the whole analysis, with every step run by me, and I am extending it by assembling the genome from the paper's raw reads (see [Planned: assembly from raw reads](#planned-assembly-from-raw-reads)).
+This began as a group project for BINF6310 (Introduction to Bioinformatics, Northeastern University). This repository is my own rerun of the whole analysis, with every step run by me, and I extended it by assembling the genome from the paper's raw reads with a Nextflow workflow (see [Assembly from raw reads](#assembly-from-raw-reads)).
 
 ## Paper
 
@@ -10,23 +10,24 @@ Vaitekenas A, Tai AS, Ramsay JP, Stick SM, Agudelo-Romero P, Kicic A, WAERP, ARE
 
 ## Results so far
 
-Every value the paper reports for Kara-mokiny 8 was reproduced from the GenBank sequence, except that the closest relative depends on how it is measured. The assembled-genome column is filled in once the assembly work is done.
+Every value the paper reports for Kara-mokiny 8 was reproduced from the GenBank sequence, except that the closest relative depends on how it is measured. The assembled-genome column is the same four analyses run on the genome I assembled from the paper's reads.
 
 | Measure | Paper | Published genome (GenBank FASTA) | Assembled genome (from reads) |
 |---|---|---|---|
-| Genome size (bp) | 66,420 | 66,420 | _not yet run_ |
-| GC content (%) | 55.68 | 55.68 | _not yet run_ |
-| No. of CDS | 91 | 91 | _not yet run_ |
-| No. of hypothetical proteins | 55 | 55 | _not yet run_ |
-| No. of tRNAs | 0 | 0 | _not yet run_ |
-| Antibiotic resistance genes | 0 | 0 | _not yet run_ |
-| Bacterial virulence genes | 0 | 0 | _not yet run_ |
-| Closest related phage | PASA16 (MT933737.1) | PASA16 tested directly; BLASTn core_nt ranked BCN_23 first (see note) | _not yet run_ |
-| ANI to closest relative (%) | 97.26 | 97.26 (JSpeciesWS ANIb) | _not yet run_ |
+| Genome size (bp) | 66,420 | 66,420 | 66,420 (1 contig) |
+| GC content (%) | 55.68 | 55.68 | 55.68 |
+| No. of CDS | 91 | 91 | 93 |
+| No. of hypothetical proteins | 55 | 55 | 57 |
+| No. of tRNAs | 0 | 0 | 0 |
+| Antibiotic resistance genes | 0 | 0 | 0 |
+| Bacterial virulence genes | 0 | 0 | 0 |
+| Closest related phage | PASA16 (MT933737.1) | PASA16 tested directly; BLASTn core_nt ranked BCN_23 first (see note) | PASA16 tested directly (BLASTn best block 98.39%, 99% query coverage); core_nt not run |
+| ANI to closest relative (%) | 97.26 | 97.26 (JSpeciesWS ANIb) | 97.33 (pyani ANIb) |
 
-The full table with sources and notes is in [`Comparison_with_Paper.md`](Comparison_with_Paper.md). Two things to know:
+The full table with sources and notes is in [`Comparison_with_Paper.md`](Comparison_with_Paper.md). Three things to know:
 
 - **Closest relative:** a BLASTn search against NCBI core_nt ranks *Pseudomonas* phage BCN_23 (PZ796999.1, 97.64% identity) first, and PASA16 is not in the top 100. Many of the top hits were deposited after the paper was published, so the database has grown. Compared directly with PASA16, the ANI is 97.26%, matching the paper.
+- **Assembled genome:** it is 66,420 bp, the same length as the published genome, and pyani ANIb between the two is 100%. Prokka called two more CDS on it (93 vs. 91), both hypothetical proteins; I have not yet worked out why. The ANI differs from the paper's by 0.07 because the paper used JSpeciesWS and the assembled-genome number is pyani ANIb (the published genome gives 97.30 with pyani).
 - **ANI covers one pair only:** ANI was calculated only for Kara-mokiny 8 vs. PASA16. It confirms the paper's value but does not rank PASA16 against other phages such as BCN_23.
 
 ## Repository layout
@@ -42,8 +43,8 @@ The full table with sources and notes is in [`Comparison_with_Paper.md`](Compari
 │   ├── Abricate/                  Resistance and virulence gene screen
 │   ├── BLASTn/                    Similarity searches (core_nt and PASA16 pairwise)
 │   └── JSpecies/                  Average nucleotide identity (JSpeciesWS and pyani)
-├── Genome_Assembly/               Reads -> assembled genome (planned, empty)
-├── Assembled_Genome_Analysis/     The same four analyses on my own assembly (planned, empty)
+├── Genome_Assembly/               Nextflow workflow and the assembly it produced (reads -> kara8.fasta)
+├── Assembled_Genome_Analysis/     Prokka/PHROGs, Abricate, BLASTn and pyani results on that assembly (done)
 └── Comparison_with_Paper.md       Paper vs. results, with notes
 ```
 
@@ -53,8 +54,7 @@ Details for each step:
 - [Abricate](Published_Genome_Analysis/Abricate/README.md)
 - [BLASTn](Published_Genome_Analysis/BLASTn/README.md)
 - [JSpecies / ANI](Published_Genome_Analysis/JSpecies/README.md)
-
-`Genome_Assembly/` and `Assembled_Genome_Analysis/` only hold `.gitkeep` placeholder files for now.
+- [Genome assembly and the Nextflow workflow](Genome_Assembly/README.md)
 
 ## Tools
 
@@ -64,6 +64,7 @@ Details for each step:
 | Resistance and virulence screen | Abricate | 1.4.0; databases: ncbi, card, resfinder, argannot, vfdb |
 | Similarity search | NCBI BLASTn | Run on the NCBI website and with a script (core_nt and PASA16) |
 | Average nucleotide identity | JSpeciesWS (ANIb, ANIm) and pyani (ANIb cross-check) | pyani 0.2.13.1 |
+| Assembly workflow | Nextflow with SRA Toolkit, FastQC, Trimmomatic, BBMap, SPAdes, QUAST | Nextflow 25.04.6; SPAdes 3.15.4, BBMap 38.18, FastQC 0.11.9, Trimmomatic 0.40, QUAST 5.3.0 |
 
 Where a step was run two ways (by hand and by script), the results agree.
 
@@ -93,20 +94,19 @@ prokka --outdir Kara8 --prefix kara8 --cpus 4 FASTA_Sequences/kara-mokiny_8.fast
 
 The PHROGs database file (about 370 MB) is not in this repository. Set it up first by following the instructions in `Published_Genome_Analysis/Prokka/Phrogs/README.md`.
 
-## Planned: assembly from raw reads
+## Assembly from raw reads
 
-The paper deposited its reads in the NCBI Sequence Read Archive (SRX17294654, BioProject PRJNA862681). The next step is to assemble Kara-mokiny 8 from those reads, then run the same four analyses on my assembly and compare it with the paper and with the GenBank sequence. The authors describe their steps in the paper and provide the software, versions and parameters in a Docker image ([Phanatic](https://github.com/JoshuaIszatt/Phanatic), v1.0.3 in the paper). The repository has since been archived (read-only), and its latest version is 2.2.4.
+The paper deposited its reads in the NCBI Sequence Read Archive (SRX17294654, BioProject PRJNA862681). I assembled Kara-mokiny 8 from those reads with a Nextflow workflow, then ran the same four analyses on my assembly and compared it with the paper and with the GenBank sequence. The authors describe their steps in the paper and provide the software, versions and parameters in a Docker image ([Phanatic](https://github.com/JoshuaIszatt/Phanatic), v1.0.3 in the paper). The repository has since been archived (read-only), and its latest version is 2.2.4, so the workflow uses the parameters the paper lists and the Phanatic 2.2.4 versions where the paper gives none. See [`Genome_Assembly/README.md`](Genome_Assembly/README.md) for how to run it.
 
-Planned work, as a Nextflow workflow:
-
-- [ ] Download the reads from SRA
-- [ ] Trim adapters and low-quality bases (paper: Trimmomatic, HEADCROP 15)
-- [ ] Deduplicate, normalize and merge reads (paper: BBMap)
-- [ ] Assemble (paper: SPAdes)
-- [ ] Assess the assembly with Quast and CheckV (paper: 100% complete, high quality)
-- [ ] Compare my assembly with OP310974.1 (length, alignment, ANI)
-- [ ] Rerun Prokka/PHROGs, Abricate, BLASTn and ANI on the assembly
-- [ ] Fill in the "Assembled genome" column in the results table above
+- [x] Download the reads from SRA
+- [x] Trim adapters and low-quality bases (paper: Trimmomatic, HEADCROP 15)
+- [x] Deduplicate, normalize and merge reads (paper: BBMap)
+- [x] Assemble (paper: SPAdes), giving one 66,420 bp contig
+- [x] Assess the assembly with Quast
+- [ ] Assess the assembly with CheckV (paper: 100% complete, high quality). Skipped so far because it needs a separate database download
+- [x] Compare my assembly with OP310974.1 (same length; pyani ANIb 100%)
+- [x] Rerun Prokka/PHROGs, Abricate, BLASTn and ANI on the assembly
+- [x] Fill in the "Assembled genome" column in the results table above
 
 Paper values to compare against: 187,247 reads used in assembly, 588x post-normalization coverage, CheckV completeness 100%.
 
