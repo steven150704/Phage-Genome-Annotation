@@ -23,3 +23,23 @@ Every value reported in the paper for Kara-mokiny 8 was reproduced, except that 
 - **Abricate:** the genome was searched against five databases (ncbi, card, resfinder, argannot, vfdb) with Abricate 1.4.0. All five returned 0 hits, so no antibiotic resistance or virulence genes were found.
 - **Closest related phage:** the paper names PASA16 as the closest relative. Our BLASTn core_nt search ranked *Pseudomonas* phage BCN_23 (PZ796999.1, 97.64% identity) first, and PASA16 did not appear in the top 100 hits. Many of the top hits were deposited after the paper was published, so the database has grown. Against PASA16 directly, BLASTn showed 99% query coverage, and the ANI is 97.26%, matching the paper. ANI was calculated only for the PASA16 pair, so this project does not rank PASA16 against BCN_23.
 - **ANI:** JSpeciesWS ANIb gives 97.26% for the Kara-mokiny 8 row, matching the paper exactly. ANIm gives 97.41%, and a pyani ANIb cross-check gives 97.30%.
+
+## Assembled genome
+
+The same measures for the genome assembled from the paper's reads with the Nextflow workflow (`Genome_Assembly/`, results in `Assembled_Genome_Analysis/`):
+
+| Measure | Paper | Published genome | Assembled genome | Match (assembled vs. paper) |
+|---|---|---|---|---|
+| Genome size (bp) | 66,420 | 66,420 | 66,420 (1 contig) | Yes |
+| GC content (%) | 55.68 | 55.68 | 55.68 | Yes |
+| No. of CDS | 91 | 91 | 93 | No |
+| No. of hypothetical proteins | 55 | 55 | 57 | No |
+| No. of tRNAs | 0 | 0 | 0 | Yes |
+| No. of antibiotic resistance genes | 0 | 0 | 0 | Yes |
+| No. of bacterial virulence genes | 0 | 0 | 0 | Yes |
+| Closest related phage | PASA16 (MT933737.1) | PASA16 tested directly | PASA16 tested directly (BLASTn best block 98.39%, 99% query coverage) | Partly |
+| ANI (%) | 97.26 | 97.26 (JSpeciesWS ANIb); 97.30 (pyani ANIb) | 97.33 (pyani ANIb) | Close |
+
+- The assembled genome has the same length as the published one and pyani ANIb between them is 100%. Prokka called two more CDS on it, both hypothetical proteins. I have not yet checked whether small sequence differences or a different start position explain this.
+- The BLASTn best block against PASA16 (98.389%) is identical for the published and assembled genomes. The BLASTn core_nt search was not run on the assembled genome.
+- The paper used JSpeciesWS for ANI; the workflow uses pyani ANIb because JSpeciesWS cannot be scripted.
